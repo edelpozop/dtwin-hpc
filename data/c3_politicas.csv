@@ -1,0 +1,11 @@
+scenario,app,best,best_s,fill,fill_loss_pct,spread,spread_loss_pct,twin,twin_loss_pct
+512 ranks,gromacs,16/node,69.69,128/node,44.009183527048364,16/node,0.0,16/node,0.0
+512 ranks,pennant,16/node,22.56,128/node,76.72872340425532,16/node,0.0,16/node,0.0
+512 ranks,quicksilver,16/node,337.17,128/node,32.402052377139135,16/node,0.0,16/node,0.0
+512 ranks,amg,16/node,6.34,128/node,125.55205047318614,16/node,0.0,16/node,0.0
+1024 ranks,pennant,32/node,17.249068,128/node,12.066031625592743,,nan,64/node,3.4450499006670965
+1024 ranks,amg,32/node,6.003073,128/node,62.24350428522194,,nan,32/node,0.0
+16 nodes,gromacs,128 ranks,64.594942,1024 ranks,14.545479427785523,256 ranks,4.389853001183908,128 ranks,0.0
+16 nodes,pennant,1024 ranks,17.843307,1024 ranks,0.0,256 ranks,160.49091684629983,1024 ranks,0.0
+16 nodes,quicksilver,1024 ranks,26.865269,1024 ranks,0.0,256 ranks,132.0835313430139,1024 ranks,0.0
+16 nodes,amg,1024 ranks,6.620844,1024 ranks,0.0,256 ranks,86.01154173093339,1024 ranks,0.0

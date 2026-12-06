@@ -1,0 +1,16 @@
+app,procesos_por_nodo,medido_ucc_s,medido_tuned_s,simulado_s
+stencil2d,128,0.432788,nan,0.441181
+stencil2d,64,0.43491,nan,0.441509
+stencil2d,32,0.43798,nan,0.441862
+stencil2d,16,0.24632,nan,0.241164
+stencil2d,8,0.093249,nan,0.0895586
+fft_transpose,128,2.686519,8.60182,1.78533
+fft_transpose,64,1.82512,2.316451,1.38989
+fft_transpose,32,1.409027,2.00087,1.0168
+fft_transpose,16,0.996605,2.317438,1.13246
+fft_transpose,8,0.769692,1.809499,0.630931
+allreduce_train,128,0.903649,1.071686,0.559528
+allreduce_train,64,0.878528,1.087844,0.483415
+allreduce_train,32,0.918546,1.089478,0.474101
+allreduce_train,16,0.586347,0.744302,0.301185
+allreduce_train,8,0.329036,0.36939,0.166372

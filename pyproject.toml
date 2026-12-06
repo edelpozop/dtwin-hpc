@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dtwin"
+version = "0.1.0"
+description = "Digital twin of an HPC cluster built on SimGrid/SMPI from user-level information"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+
+[project.scripts]
+dtwin = "dtwin.cli:main"
+
+[tool.setuptools]
+packages = ["dtwin"]

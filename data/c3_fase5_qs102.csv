@@ -1,0 +1,6 @@
+app,colocacion,variante,red,medido_s,simulado_s,tiempo_simulacion_s
+quicksilver,r128,gemelo,c3-uc3m,446.417153,428.692,3603
+quicksilver,r64,gemelo,c3-uc3m,379.956068,398.856,2519
+quicksilver,r32,gemelo,c3-uc3m,384.862425,369.304,1937
+quicksilver,r16,gemelo,c3-uc3m,337.170228,315.437,1670
+quicksilver,r32rep,gemelo,c3-uc3m,585.066456,369.306,1947

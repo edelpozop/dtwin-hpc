@@ -1,0 +1,19 @@
+<?xml version='1.0'?>
+<!DOCTYPE platform SYSTEM "https://simgrid.org/simgrid.dtd">
+<platform version="4.1">
+  <!--
+    Simple cluster with 8 hosts (host0..host7).
+    - speed    : CPU speed (10 GFLOPS per core)
+    - bw       : bandwidth of the host<->switch links (125 MB/s = 1 Gbps)
+    - lat      : host<->switch latency (50 µs)
+    - bb_bw    : bandwidth of the cluster backbone
+    - bb_lat   : backbone latency
+  -->
+  <zone id="world" routing="Full">
+    <cluster id="cluster"
+             prefix="host" suffix="" radical="0-7"
+             speed="10Gf" core="4"
+             bw="125MBps" lat="50us"
+             bb_bw="2.25GBps" bb_lat="500us"/>
+  </zone>
+</platform>

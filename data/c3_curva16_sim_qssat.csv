@@ -1,0 +1,5 @@
+app,procesos,procesos_por_nodo,captura_por_nodo,medido_s,simulado_s,tiempo_simulacion_s
+quicksilver,16,1,16,910.950835,910.908,21.74343252601102
+quicksilver,32,2,32,433.434886,426.793,51.82378796720877
+quicksilver,64,4,64,216.550413,185.763,130.87251763301902
+quicksilver,128,8,128,113.616908,98.9723,322.1492002529558

@@ -1,0 +1,33 @@
+app,colocacion,variante,red,medido_s,simulado_s,tiempo_simulacion_s
+amg,r128,gemelo,c3-uc3m,14.300653,nan,3600.03117787512
+amg,r128,traza propia,c3-uc3m,14.300653,nan,3600.030274650082
+amg,r128,gemelo,c3-uc3m-cables,14.300653,nan,3600.1286588739604
+amg,r128,traza propia,c3-uc3m-cables,14.300653,nan,3600.035856394097
+amg,r64,gemelo,c3-uc3m,11.549569,nan,3600.029752725037
+amg,r64,gemelo,c3-uc3m-cables,11.549569,nan,3600.0446598820854
+amg,r32,gemelo,c3-uc3m,10.960409,nan,3600.0274128289893
+amg,r32,traza propia,c3-uc3m,10.960409,nan,3600.0243659957778
+amg,r32,gemelo,c3-uc3m-cables,10.960409,nan,3600.123297564918
+amg,r32,traza propia,c3-uc3m-cables,10.960409,nan,3600.100541413063
+amg,r16,gemelo,c3-uc3m,6.340223,nan,3600.1294848530088
+amg,r16,traza propia,c3-uc3m,6.340223,nan,3600.10698712687
+amg,r16,gemelo,c3-uc3m-cables,6.340223,nan,3600.117718180176
+amg,r16,traza propia,c3-uc3m-cables,6.340223,nan,3600.1786859428976
+amg,r32rep,gemelo,c3-uc3m,11.012383,nan,3600.1166265639476
+amg,r32rep,gemelo,c3-uc3m-cables,11.012383,nan,3600.188632264035
+quicksilver,r128,gemelo,c3-uc3m,2.009616,1.73669,200.08518338412978
+quicksilver,r128,traza propia,c3-uc3m,2.009616,1.73669,202.28049002494663
+quicksilver,r128,gemelo,c3-uc3m-cables,2.009616,1.73669,199.91173298307694
+quicksilver,r128,traza propia,c3-uc3m-cables,2.009616,1.73669,199.9122198971454
+quicksilver,r64,gemelo,c3-uc3m,1.815766,1.73139,138.9985874129925
+quicksilver,r64,gemelo,c3-uc3m-cables,1.815766,1.73139,138.98182392399758
+quicksilver,r32,gemelo,c3-uc3m,1.624067,1.7252,106.88898090994917
+quicksilver,r32,traza propia,c3-uc3m,1.624067,1.62402,110.4482965930365
+quicksilver,r32,gemelo,c3-uc3m-cables,1.624067,1.7252,106.20972996298224
+quicksilver,r32,traza propia,c3-uc3m-cables,1.624067,1.62402,110.58039874909446
+quicksilver,r16,gemelo,c3-uc3m,1.036837,0.967148,88.61574078188278
+quicksilver,r16,traza propia,c3-uc3m,1.036837,0.943871,91.99479049490765
+quicksilver,r16,gemelo,c3-uc3m-cables,1.036837,0.967153,89.3560624460224
+quicksilver,r16,traza propia,c3-uc3m-cables,1.036837,0.943876,93.99707316909917
+quicksilver,r32rep,gemelo,c3-uc3m,1.617046,1.72552,106.37951252609491
+quicksilver,r32rep,gemelo,c3-uc3m-cables,1.617046,1.72552,107.62877881689928

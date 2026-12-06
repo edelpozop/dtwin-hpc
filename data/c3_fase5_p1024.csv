@@ -1,0 +1,5 @@
+app,colocacion,variante,red,medido_s,simulado_s,tiempo_simulacion_s
+pennant,r128,gemelo,c3-uc3m,19.330346,18.9937,654.5217103629839
+pennant,r64,gemelo,c3-uc3m,17.843307,18.8484,509.68477400788106
+amg,r128,gemelo,c3-uc3m,9.739596,6.94945,4405.8991454099305
+amg,r64,gemelo,c3-uc3m,6.620844,5.63534,4171.524118065834

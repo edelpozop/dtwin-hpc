@@ -1,0 +1,829 @@
+posicion,modelo,prueba,bytes,medido_us,simulado_us
+samesw,SMPI por defecto,lat,1,1.54,3.2049999999999996
+samesw,SMPI por defecto,lat,2,1.54,3.2051
+samesw,SMPI por defecto,lat,4,1.57,3.205295
+samesw,SMPI por defecto,lat,8,1.59,3.20569
+samesw,SMPI por defecto,lat,16,1.58,3.20648
+samesw,SMPI por defecto,lat,32,1.73,3.208055
+samesw,SMPI por defecto,lat,64,1.87,3.2112049999999996
+samesw,SMPI por defecto,lat,128,1.93,3.2175100000000003
+samesw,SMPI por defecto,lat,256,2.55,3.17028
+samesw,SMPI por defecto,lat,512,2.69,3.2308499999999998
+samesw,SMPI por defecto,lat,1024,3.24,3.34426
+samesw,SMPI por defecto,lat,2048,4.28,2.83227
+samesw,SMPI por defecto,lat,4096,6.16,3.4153099999999994
+samesw,SMPI por defecto,lat,8192,9.39,4.082725
+samesw,SMPI por defecto,lat,16384,13.32,7.42665
+samesw,SMPI por defecto,lat,32768,23.37,9.30485
+samesw,SMPI por defecto,lat,65536,37.55,24.0881
+samesw,SMPI por defecto,lat,131072,62.89,29.6615
+samesw,SMPI por defecto,lat,262144,78.5,40.808350000000004
+samesw,SMPI por defecto,lat,524288,59.67,63.102000000000004
+samesw,SMPI por defecto,lat,1048576,106.33,107.6895
+samesw,SMPI por defecto,lat,2097152,188.5,196.864
+samesw,SMPI por defecto,lat,4194304,363.33,375.2135
+samesw,SMPI por defecto,bw,1,26.016260162601625,6.5158000000000005
+samesw,SMPI por defecto,bw,2,26.069246435845216,6.5221
+samesw,SMPI por defecto,bw,4,25.910931174089068,6.534725000000001
+samesw,SMPI por defecto,bw,8,26.122448979591834,6.559925
+samesw,SMPI por defecto,bw,16,26.129114570043377,6.610375
+samesw,SMPI por defecto,bw,32,26.07588489941431,6.711250000000001
+samesw,SMPI por defecto,bw,64,29.4400920002875,6.912999999999999
+samesw,SMPI por defecto,bw,128,28.942905596382136,7.3165000000000004
+samesw,SMPI por defecto,bw,256,32.69476372924649,10.4301
+samesw,SMPI por defecto,bw,512,33.6140660422843,14.306675
+samesw,SMPI por defecto,bw,1024,36.092875710446314,21.87645
+samesw,SMPI por defecto,bw,2048,63.532194582856704,23.1217
+samesw,SMPI por defecto,bw,4096,39.74570656186842,33.36425
+samesw,SMPI por defecto,bw,8192,64.59946919534055,45.33175
+samesw,SMPI por defecto,bw,16384,102.51172175926108,129.073
+samesw,SMPI por defecto,bw,32768,197.1991661251997,249.27674999999996
+samesw,SMPI por defecto,bw,65536,386.2332646684795,378.505
+samesw,SMPI por defecto,bw,131072,765.1061019812148,735.2025
+samesw,SMPI por defecto,bw,262144,1520.7966743595368,1448.6
+samesw,SMPI por defecto,bw,524288,3084.645275876112,2875.4
+samesw,SMPI por defecto,bw,1048576,6110.888784676535,5728.974999999999
+samesw,SMPI por defecto,bw,2097152,12243.4508470309,11436.175
+samesw,SMPI por defecto,bw,4194304,24417.962843025245,22850.525
+samesw,sin factores,lat,1,1.54,1.5913599999999999
+samesw,sin factores,lat,2,1.54,1.5914400000000002
+samesw,sin factores,lat,4,1.57,1.5916000000000001
+samesw,sin factores,lat,8,1.59,1.59192
+samesw,sin factores,lat,16,1.58,1.59256
+samesw,sin factores,lat,32,1.73,1.59384
+samesw,sin factores,lat,64,1.87,1.5964
+samesw,sin factores,lat,128,1.93,1.60152
+samesw,sin factores,lat,256,2.55,1.6117599999999999
+samesw,sin factores,lat,512,2.69,1.6322400000000001
+samesw,sin factores,lat,1024,3.24,1.6732
+samesw,sin factores,lat,2048,4.28,1.7551199999999998
+samesw,sin factores,lat,4096,6.16,1.91896
+samesw,sin factores,lat,8192,9.39,2.24664
+samesw,sin factores,lat,16384,13.32,2.902
+samesw,sin factores,lat,32768,23.37,4.21272
+samesw,sin factores,lat,65536,37.55,6.834149999999999
+samesw,sin factores,lat,131072,62.89,12.07705
+samesw,sin factores,lat,262144,78.5,22.5628
+samesw,sin factores,lat,524288,59.67,43.5343
+samesw,sin factores,lat,1048576,106.33,85.4775
+samesw,sin factores,lat,2097152,188.5,169.3635
+samesw,sin factores,lat,4194304,363.33,337.1355
+samesw,sin factores,bw,1,26.016260162601625,3.26865
+samesw,sin factores,bw,2,26.069246435845216,3.27375
+samesw,sin factores,bw,4,25.910931174089068,3.284
+samesw,sin factores,bw,8,26.122448979591834,3.3044749999999996
+samesw,sin factores,bw,16,26.129114570043377,3.34545
+samesw,sin factores,bw,32,26.07588489941431,3.4273499999999997
+samesw,sin factores,bw,64,29.4400920002875,3.5912
+samesw,sin factores,bw,128,28.942905596382136,3.918875
+samesw,sin factores,bw,256,32.69476372924649,4.57425
+samesw,sin factores,bw,512,33.6140660422843,5.88495
+samesw,sin factores,bw,1024,36.092875710446314,8.506400000000001
+samesw,sin factores,bw,2048,63.532194582856704,13.749275
+samesw,sin factores,bw,4096,39.74570656186842,24.23505
+samesw,sin factores,bw,8192,64.59946919534055,45.2065
+samesw,sin factores,bw,16384,102.51172175926108,87.1495
+samesw,sin factores,bw,32768,197.1991661251997,171.03575
+samesw,sin factores,bw,65536,386.2332646684795,338.8075
+samesw,sin factores,bw,131072,765.1061019812148,674.3525
+samesw,sin factores,bw,262144,1520.7966743595368,1345.44
+samesw,sin factores,bw,524288,3084.645275876112,2687.625
+samesw,sin factores,bw,1048576,6110.888784676535,5371.975
+samesw,sin factores,bw,2097152,12243.4508470309,10740.675
+samesw,sin factores,bw,4194304,24417.962843025245,21478.1
+samesw,ajustado,lat,1,1.54,1.60744
+samesw,ajustado,lat,2,1.54,1.6075349999999997
+samesw,ajustado,lat,4,1.57,1.6077149999999998
+samesw,ajustado,lat,8,1.59,1.6080750000000001
+samesw,ajustado,lat,16,1.58,1.6421899999999998
+samesw,ajustado,lat,32,1.73,1.778795
+samesw,ajustado,lat,64,1.87,1.915255
+samesw,ajustado,lat,128,1.93,1.97671
+samesw,ajustado,lat,256,2.55,2.64181
+samesw,ajustado,lat,512,2.69,2.6968300000000003
+samesw,ajustado,lat,1024,3.24,3.2155
+samesw,ajustado,lat,2048,4.28,4.181290000000001
+samesw,ajustado,lat,4096,6.16,6.036550000000001
+samesw,ajustado,lat,8192,9.39,9.0395
+samesw,ajustado,lat,16384,13.32,12.816300000000002
+samesw,ajustado,lat,32768,23.37,22.610100000000003
+samesw,ajustado,lat,65536,37.55,36.48965
+samesw,ajustado,lat,131072,62.89,60.5125
+samesw,ajustado,lat,262144,78.5,63.449000000000005
+samesw,ajustado,lat,524288,59.67,59.624
+samesw,ajustado,lat,1048576,106.33,108.244
+samesw,ajustado,lat,2097152,188.5,195.662
+samesw,ajustado,lat,4194304,363.33,380.437
+samesw,ajustado,bw,1,26.016260162601625,27.74
+samesw,ajustado,bw,2,26.069246435845216,27.74
+samesw,ajustado,bw,4,25.910931174089068,27.74025
+samesw,ajustado,bw,8,26.122448979591834,27.7405
+samesw,ajustado,bw,16,26.129114570043377,27.80675
+samesw,ajustado,bw,32,26.07588489941431,27.841
+samesw,ajustado,bw,64,29.4400920002875,30.2045
+samesw,ajustado,bw,128,28.942905596382136,31.718750000000004
+samesw,ajustado,bw,256,32.69476372924649,32.416000000000004
+samesw,ajustado,bw,512,33.6140660422843,34.30125
+samesw,ajustado,bw,1024,36.092875710446314,37.5655
+samesw,ajustado,bw,2048,63.532194582856704,61.501000000000005
+samesw,ajustado,bw,4096,39.74570656186842,41.353
+samesw,ajustado,bw,8192,64.59946919534055,66.02
+samesw,ajustado,bw,16384,102.51172175926108,108.13825
+samesw,ajustado,bw,32768,197.1991661251997,211.55499999999998
+samesw,ajustado,bw,65536,386.2332646684795,412.68
+samesw,ajustado,bw,131072,765.1061019812148,811.195
+samesw,ajustado,bw,262144,1520.7966743595368,1563.115
+samesw,ajustado,bw,524288,3084.645275876112,3057.25
+samesw,ajustado,bw,1048576,6110.888784676535,6101.8
+samesw,ajustado,bw,2097152,12243.4508470309,12181.074999999999
+samesw,ajustado,bw,4194304,24417.962843025245,24349.6
+crossgrp,SMPI por defecto,lat,1,1.82,3.6482249999999996
+crossgrp,SMPI por defecto,lat,2,1.84,3.648325
+crossgrp,SMPI por defecto,lat,4,1.94,3.648525
+crossgrp,SMPI por defecto,lat,8,1.94,3.648915
+crossgrp,SMPI por defecto,lat,16,1.94,3.6497050000000004
+crossgrp,SMPI por defecto,lat,32,2.08,3.65128
+crossgrp,SMPI por defecto,lat,64,2.23,3.654435
+crossgrp,SMPI por defecto,lat,128,2.3,3.6607399999999997
+crossgrp,SMPI por defecto,lat,256,3.11,3.6000300000000003
+crossgrp,SMPI por defecto,lat,512,3.07,3.6606
+crossgrp,SMPI por defecto,lat,1024,3.62,3.7733250000000003
+crossgrp,SMPI por defecto,lat,2048,4.62,3.186635
+crossgrp,SMPI por defecto,lat,4096,6.68,3.8291299999999997
+crossgrp,SMPI por defecto,lat,8192,9.79,4.564075
+crossgrp,SMPI por defecto,lat,16384,13.81,8.1941
+crossgrp,SMPI por defecto,lat,32768,24.47,10.0723
+crossgrp,SMPI por defecto,lat,65536,39.5,26.649699999999996
+crossgrp,SMPI por defecto,lat,131072,64.55,32.2231
+crossgrp,SMPI por defecto,lat,262144,51.8,43.36995
+crossgrp,SMPI por defecto,lat,524288,61.24,65.6635
+crossgrp,SMPI por defecto,lat,1048576,112.24,110.25099999999999
+crossgrp,SMPI por defecto,lat,2097152,202.61,199.4255
+crossgrp,SMPI por defecto,lat,4194304,376.71,377.77500000000003
+crossgrp,SMPI por defecto,bw,1,26.446280991735534,7.40225
+crossgrp,SMPI por defecto,bw,2,26.61122661122661,7.408550000000001
+crossgrp,SMPI por defecto,bw,4,26.36457260556128,7.421175
+crossgrp,SMPI por defecto,bw,8,26.405363589479112,7.446400000000001
+crossgrp,SMPI por defecto,bw,16,26.501035196687372,7.496825
+crossgrp,SMPI por defecto,bw,32,26.63891779396462,7.5977
+crossgrp,SMPI por defecto,bw,64,28.022165971129507,7.79945
+crossgrp,SMPI por defecto,bw,128,31.55137883222924,8.202950000000001
+crossgrp,SMPI por defecto,bw,256,29.28957059601702,11.303075
+crossgrp,SMPI por defecto,bw,512,32.13588710072867,15.179649999999999
+crossgrp,SMPI por defecto,bw,1024,36.253803175305634,22.74875
+crossgrp,SMPI por defecto,bw,2048,56.80087711315367,23.919275000000003
+crossgrp,SMPI por defecto,bw,4096,40.52975135823771,34.22125
+crossgrp,SMPI por defecto,bw,8192,65.37680747380129,46.25625
+crossgrp,SMPI por defecto,bw,16384,103.94898194878566,130.28375
+crossgrp,SMPI por defecto,bw,32768,198.45505843921725,250.48749999999998
+crossgrp,SMPI por defecto,bw,65536,388.48378193134874,381.51
+crossgrp,SMPI por defecto,bw,131072,766.6493327033397,738.2075
+crossgrp,SMPI por defecto,bw,262144,1523.011087690249,1451.605
+crossgrp,SMPI por defecto,bw,524288,3089.6811833343154,2878.4
+crossgrp,SMPI por defecto,bw,1048576,6114.184766120046,5732.0
+crossgrp,SMPI por defecto,bw,2097152,12214.192254385654,11439.175
+crossgrp,SMPI por defecto,bw,4194304,23866.763519971548,22853.524999999998
+crossgrp,sin factores,lat,1,1.82,1.8113599999999999
+crossgrp,sin factores,lat,2,1.84,1.81144
+crossgrp,sin factores,lat,4,1.94,1.8116
+crossgrp,sin factores,lat,8,1.94,1.8119200000000002
+crossgrp,sin factores,lat,16,1.94,1.8125600000000002
+crossgrp,sin factores,lat,32,2.08,1.81384
+crossgrp,sin factores,lat,64,2.23,1.8164
+crossgrp,sin factores,lat,128,2.3,1.8215200000000003
+crossgrp,sin factores,lat,256,3.11,1.8317599999999998
+crossgrp,sin factores,lat,512,3.07,1.85224
+crossgrp,sin factores,lat,1024,3.62,1.8932000000000002
+crossgrp,sin factores,lat,2048,4.62,1.97512
+crossgrp,sin factores,lat,4096,6.68,2.13896
+crossgrp,sin factores,lat,8192,9.79,2.46664
+crossgrp,sin factores,lat,16384,13.81,3.1220000000000003
+crossgrp,sin factores,lat,32768,24.47,4.43272
+crossgrp,sin factores,lat,65536,39.5,7.054149999999999
+crossgrp,sin factores,lat,131072,64.55,12.29705
+crossgrp,sin factores,lat,262144,51.8,22.782799999999998
+crossgrp,sin factores,lat,524288,61.24,43.75429999999999
+crossgrp,sin factores,lat,1048576,112.24,85.69749999999999
+crossgrp,sin factores,lat,2097152,202.61,169.5835
+crossgrp,sin factores,lat,4194304,376.71,337.35549999999995
+crossgrp,sin factores,bw,1,26.446280991735534,3.70865
+crossgrp,sin factores,bw,2,26.61122661122661,3.7137499999999997
+crossgrp,sin factores,bw,4,26.36457260556128,3.7239999999999998
+crossgrp,sin factores,bw,8,26.405363589479112,3.744475
+crossgrp,sin factores,bw,16,26.501035196687372,3.78545
+crossgrp,sin factores,bw,32,26.63891779396462,3.8673500000000005
+crossgrp,sin factores,bw,64,28.022165971129507,4.031199999999999
+crossgrp,sin factores,bw,128,31.55137883222924,4.358875
+crossgrp,sin factores,bw,256,29.28957059601702,5.0142500000000005
+crossgrp,sin factores,bw,512,32.13588710072867,6.32495
+crossgrp,sin factores,bw,1024,36.253803175305634,8.946399999999999
+crossgrp,sin factores,bw,2048,56.80087711315367,14.189275
+crossgrp,sin factores,bw,4096,40.52975135823771,24.67505
+crossgrp,sin factores,bw,8192,65.37680747380129,45.646499999999996
+crossgrp,sin factores,bw,16384,103.94898194878566,87.5895
+crossgrp,sin factores,bw,32768,198.45505843921725,171.47575
+crossgrp,sin factores,bw,65536,388.48378193134874,339.2475
+crossgrp,sin factores,bw,131072,766.6493327033397,674.7925
+crossgrp,sin factores,bw,262144,1523.011087690249,1345.88
+crossgrp,sin factores,bw,524288,3089.6811833343154,2688.05
+crossgrp,sin factores,bw,1048576,6114.184766120046,5372.425
+crossgrp,sin factores,bw,2097152,12214.192254385654,10741.125
+crossgrp,sin factores,bw,4194304,23866.763519971548,21478.55
+crossgrp,ajustado,lat,1,1.82,1.8296400000000002
+crossgrp,ajustado,lat,2,1.84,1.829735
+crossgrp,ajustado,lat,4,1.94,1.8299149999999997
+crossgrp,ajustado,lat,8,1.94,1.830275
+crossgrp,ajustado,lat,16,1.94,1.8690099999999998
+crossgrp,ajustado,lat,32,2.08,2.024315
+crossgrp,ajustado,lat,64,2.23,2.179255
+crossgrp,ajustado,lat,128,2.3,2.2484100000000002
+crossgrp,ajustado,lat,256,3.11,3.0039299999999995
+crossgrp,ajustado,lat,512,3.07,3.06335
+crossgrp,ajustado,lat,1024,3.62,3.6473600000000004
+crossgrp,ajustado,lat,2048,4.62,4.73393
+crossgrp,ajustado,lat,4096,6.68,6.8202
+crossgrp,ajustado,lat,8192,9.79,10.18725
+crossgrp,ajustado,lat,16384,13.81,14.383799999999999
+crossgrp,ajustado,lat,32768,24.47,25.3271
+crossgrp,ajustado,lat,65536,39.5,40.715849999999996
+crossgrp,ajustado,lat,131072,64.55,67.24
+crossgrp,ajustado,lat,262144,51.8,68.938
+crossgrp,ajustado,lat,524288,61.24,61.294
+crossgrp,ajustado,lat,1048576,112.24,110.06099999999999
+crossgrp,ajustado,lat,2097152,202.61,196.415
+crossgrp,ajustado,lat,4194304,376.71,380.437
+crossgrp,ajustado,bw,1,26.446280991735534,28.18425
+crossgrp,ajustado,bw,2,26.61122661122661,28.1845
+crossgrp,ajustado,bw,4,26.36457260556128,28.18475
+crossgrp,ajustado,bw,8,26.405363589479112,28.185
+crossgrp,ajustado,bw,16,26.501035196687372,28.255750000000003
+crossgrp,ajustado,bw,32,26.63891779396462,28.30875
+crossgrp,ajustado,bw,64,28.022165971129507,30.690749999999998
+crossgrp,ajustado,bw,128,31.55137883222924,32.21275
+crossgrp,ajustado,bw,256,29.28957059601702,33.00025
+crossgrp,ajustado,bw,512,32.13588710072867,34.89
+crossgrp,ajustado,bw,1024,36.253803175305634,38.21975
+crossgrp,ajustado,bw,2048,56.80087711315367,62.275749999999995
+crossgrp,ajustado,bw,4096,40.52975135823771,42.359
+crossgrp,ajustado,bw,8192,65.37680747380129,67.39
+crossgrp,ajustado,bw,16384,103.94898194878566,109.928
+crossgrp,ajustado,bw,32768,198.45505843921725,214.49425
+crossgrp,ajustado,bw,65536,388.48378193134874,417.1275
+crossgrp,ajustado,bw,131072,766.6493327033397,818.1450000000001
+crossgrp,ajustado,bw,262144,1523.011087690249,1568.825
+crossgrp,ajustado,bw,524288,3089.6811833343154,3059.15
+crossgrp,ajustado,bw,1048576,6114.184766120046,6103.85
+crossgrp,ajustado,bw,2097152,12214.192254385654,12182.05
+crossgrp,ajustado,bw,4194304,23866.763519971548,24349.800000000003
+group,SMPI por defecto,lat,1,1.85,3.6482249999999996
+group,SMPI por defecto,lat,2,1.85,3.648325
+group,SMPI por defecto,lat,4,1.88,3.648525
+group,SMPI por defecto,lat,8,1.88,3.648915
+group,SMPI por defecto,lat,16,1.88,3.6497050000000004
+group,SMPI por defecto,lat,32,2.03,3.65128
+group,SMPI por defecto,lat,64,2.17,3.654435
+group,SMPI por defecto,lat,128,2.23,3.6607399999999997
+group,SMPI por defecto,lat,256,2.87,3.6000300000000003
+group,SMPI por defecto,lat,512,2.97,3.6606
+group,SMPI por defecto,lat,1024,3.56,3.7733250000000003
+group,SMPI por defecto,lat,2048,4.66,3.186635
+group,SMPI por defecto,lat,4096,6.7,3.8291299999999997
+group,SMPI por defecto,lat,8192,9.8,4.564075
+group,SMPI por defecto,lat,16384,13.83,8.1941
+group,SMPI por defecto,lat,32768,23.99,10.0723
+group,SMPI por defecto,lat,65536,38.16,26.649699999999996
+group,SMPI por defecto,lat,131072,63.81,32.2231
+group,SMPI por defecto,lat,262144,45.69,43.36995
+group,SMPI por defecto,lat,524288,61.03,65.6635
+group,SMPI por defecto,lat,1048576,114.99,110.25099999999999
+group,SMPI por defecto,lat,2097152,217.77,199.4255
+group,SMPI por defecto,lat,4194304,347.88,377.77500000000003
+group,SMPI por defecto,bw,1,26.556016597510375,7.40225
+group,SMPI por defecto,bw,2,26.7223382045929,7.408550000000001
+group,SMPI por defecto,bw,4,26.501035196687372,7.421175
+group,SMPI por defecto,bw,8,26.51475919212843,7.446400000000001
+group,SMPI por defecto,bw,16,26.51475919212843,7.496825
+group,SMPI por defecto,bw,32,26.43262777490965,7.5977
+group,SMPI por defecto,bw,64,28.074023303632625,7.79945
+group,SMPI por defecto,bw,128,31.546518792359826,8.202950000000001
+group,SMPI por defecto,bw,256,29.27020991514069,11.303075
+group,SMPI por defecto,bw,512,34.17676630718204,15.179649999999999
+group,SMPI por defecto,bw,1024,36.27045664602323,22.74875
+group,SMPI por defecto,bw,2048,63.00054314127922,23.919275000000003
+group,SMPI por defecto,bw,4096,46.34417992878939,34.22125
+group,SMPI por defecto,bw,8192,66.59951094032837,46.25625
+group,SMPI por defecto,bw,16384,103.83431284689387,130.28375
+group,SMPI por defecto,bw,32768,198.43552921294838,250.48749999999998
+group,SMPI por defecto,bw,65536,387.58738334640907,381.51
+group,SMPI por defecto,bw,131072,766.1221030481925,738.2075
+group,SMPI por defecto,bw,262144,1522.0356204549082,1451.605
+group,SMPI por defecto,bw,524288,3083.528413878915,2878.4
+group,SMPI por defecto,bw,1048576,6057.647830863205,5732.0
+group,SMPI por defecto,bw,2097152,12105.734221330697,11439.175
+group,SMPI por defecto,bw,4194304,24250.335927583823,22853.524999999998
+group,sin factores,lat,1,1.85,1.8113599999999999
+group,sin factores,lat,2,1.85,1.81144
+group,sin factores,lat,4,1.88,1.8116
+group,sin factores,lat,8,1.88,1.8119200000000002
+group,sin factores,lat,16,1.88,1.8125600000000002
+group,sin factores,lat,32,2.03,1.81384
+group,sin factores,lat,64,2.17,1.8164
+group,sin factores,lat,128,2.23,1.8215200000000003
+group,sin factores,lat,256,2.87,1.8317599999999998
+group,sin factores,lat,512,2.97,1.85224
+group,sin factores,lat,1024,3.56,1.8932000000000002
+group,sin factores,lat,2048,4.66,1.97512
+group,sin factores,lat,4096,6.7,2.13896
+group,sin factores,lat,8192,9.8,2.46664
+group,sin factores,lat,16384,13.83,3.1220000000000003
+group,sin factores,lat,32768,23.99,4.43272
+group,sin factores,lat,65536,38.16,7.054149999999999
+group,sin factores,lat,131072,63.81,12.29705
+group,sin factores,lat,262144,45.69,22.782799999999998
+group,sin factores,lat,524288,61.03,43.75429999999999
+group,sin factores,lat,1048576,114.99,85.69749999999999
+group,sin factores,lat,2097152,217.77,169.5835
+group,sin factores,lat,4194304,347.88,337.35549999999995
+group,sin factores,bw,1,26.556016597510375,3.70865
+group,sin factores,bw,2,26.7223382045929,3.7137499999999997
+group,sin factores,bw,4,26.501035196687372,3.7239999999999998
+group,sin factores,bw,8,26.51475919212843,3.744475
+group,sin factores,bw,16,26.51475919212843,3.78545
+group,sin factores,bw,32,26.43262777490965,3.8673500000000005
+group,sin factores,bw,64,28.074023303632625,4.031199999999999
+group,sin factores,bw,128,31.546518792359826,4.358875
+group,sin factores,bw,256,29.27020991514069,5.0142500000000005
+group,sin factores,bw,512,34.17676630718204,6.32495
+group,sin factores,bw,1024,36.27045664602323,8.946399999999999
+group,sin factores,bw,2048,63.00054314127922,14.189275
+group,sin factores,bw,4096,46.34417992878939,24.67505
+group,sin factores,bw,8192,66.59951094032837,45.646499999999996
+group,sin factores,bw,16384,103.83431284689387,87.5895
+group,sin factores,bw,32768,198.43552921294838,171.47575
+group,sin factores,bw,65536,387.58738334640907,339.2475
+group,sin factores,bw,131072,766.1221030481925,674.7925
+group,sin factores,bw,262144,1522.0356204549082,1345.88
+group,sin factores,bw,524288,3083.528413878915,2688.05
+group,sin factores,bw,1048576,6057.647830863205,5372.425
+group,sin factores,bw,2097152,12105.734221330697,10741.125
+group,sin factores,bw,4194304,24250.335927583823,21478.55
+group,ajustado,lat,1,1.85,1.8296400000000002
+group,ajustado,lat,2,1.85,1.829735
+group,ajustado,lat,4,1.88,1.8299149999999997
+group,ajustado,lat,8,1.88,1.830275
+group,ajustado,lat,16,1.88,1.8690099999999998
+group,ajustado,lat,32,2.03,2.024315
+group,ajustado,lat,64,2.17,2.179255
+group,ajustado,lat,128,2.23,2.2484100000000002
+group,ajustado,lat,256,2.87,3.0039299999999995
+group,ajustado,lat,512,2.97,3.06335
+group,ajustado,lat,1024,3.56,3.6473600000000004
+group,ajustado,lat,2048,4.66,4.73393
+group,ajustado,lat,4096,6.7,6.8202
+group,ajustado,lat,8192,9.8,10.18725
+group,ajustado,lat,16384,13.83,14.383799999999999
+group,ajustado,lat,32768,23.99,25.3271
+group,ajustado,lat,65536,38.16,40.715849999999996
+group,ajustado,lat,131072,63.81,67.24
+group,ajustado,lat,262144,45.69,68.938
+group,ajustado,lat,524288,61.03,61.294
+group,ajustado,lat,1048576,114.99,110.06099999999999
+group,ajustado,lat,2097152,217.77,196.415
+group,ajustado,lat,4194304,347.88,380.437
+group,ajustado,bw,1,26.556016597510375,28.18425
+group,ajustado,bw,2,26.7223382045929,28.1845
+group,ajustado,bw,4,26.501035196687372,28.18475
+group,ajustado,bw,8,26.51475919212843,28.185
+group,ajustado,bw,16,26.51475919212843,28.255750000000003
+group,ajustado,bw,32,26.43262777490965,28.30875
+group,ajustado,bw,64,28.074023303632625,30.690749999999998
+group,ajustado,bw,128,31.546518792359826,32.21275
+group,ajustado,bw,256,29.27020991514069,33.00025
+group,ajustado,bw,512,34.17676630718204,34.89
+group,ajustado,bw,1024,36.27045664602323,38.21975
+group,ajustado,bw,2048,63.00054314127922,62.275749999999995
+group,ajustado,bw,4096,46.34417992878939,42.359
+group,ajustado,bw,8192,66.59951094032837,67.39
+group,ajustado,bw,16384,103.83431284689387,109.928
+group,ajustado,bw,32768,198.43552921294838,214.49425
+group,ajustado,bw,65536,387.58738334640907,417.1275
+group,ajustado,bw,131072,766.1221030481925,818.1450000000001
+group,ajustado,bw,262144,1522.0356204549082,1568.825
+group,ajustado,bw,524288,3083.528413878915,3059.15
+group,ajustado,bw,1048576,6057.647830863205,6103.85
+group,ajustado,bw,2097152,12105.734221330697,12182.05
+group,ajustado,bw,4194304,24250.335927583823,24349.800000000003
+intra_media,SMPI por defecto,lat,1,0.415,0.20212100000000002
+intra_media,SMPI por defecto,lat,2,0.415,0.2021595
+intra_media,SMPI por defecto,lat,4,0.415,0.20223649999999999
+intra_media,SMPI por defecto,lat,8,0.415,0.20239050000000003
+intra_media,SMPI por defecto,lat,16,0.415,0.2026985
+intra_media,SMPI por defecto,lat,32,0.595,0.203314
+intra_media,SMPI por defecto,lat,64,0.615,0.2045455
+intra_media,SMPI por defecto,lat,128,0.695,0.2070085
+intra_media,SMPI por defecto,lat,256,0.71,0.2204805
+intra_media,SMPI por defecto,lat,512,0.88,0.2441415
+intra_media,SMPI por defecto,lat,1024,1.18,0.29006299999999996
+intra_media,SMPI por defecto,lat,2048,1.795,0.26700350000000006
+intra_media,SMPI por defecto,lat,4096,2.6599999999999997,0.3539225
+intra_media,SMPI por defecto,lat,8192,4.88,0.454682
+intra_media,SMPI por defecto,lat,16384,8.195,1.0832249999999999
+intra_media,SMPI por defecto,lat,32768,8.545,1.8168900000000001
+intra_media,SMPI por defecto,lat,65536,10.7,3.34201
+intra_media,SMPI por defecto,lat,131072,20.79,5.5191
+intra_media,SMPI por defecto,lat,262144,17.13,9.873349999999999
+intra_media,SMPI por defecto,lat,524288,27.14,18.581799999999998
+intra_media,SMPI por defecto,lat,1048576,38.55,35.99875
+intra_media,SMPI por defecto,lat,2097152,70.095,70.8325
+intra_media,SMPI por defecto,lat,4194304,137.985,140.50050000000002
+intra_media,SMPI por defecto,bw,1,7.856531634046426,0.4052925
+intra_media,SMPI por defecto,bw,2,8.38556459483661,0.4053875
+intra_media,SMPI por defecto,bw,4,8.142416462247125,0.4055725
+intra_media,SMPI por defecto,bw,8,8.068757974331334,0.4059475
+intra_media,SMPI por defecto,bw,16,7.883097766599091,0.406695
+intra_media,SMPI por defecto,bw,32,8.762631338483036,0.4081925
+intra_media,SMPI por defecto,bw,64,8.74260007081387,0.41118499999999997
+intra_media,SMPI por defecto,bw,128,17.366950395039495,0.4171675
+intra_media,SMPI por defecto,bw,256,21.48522645461877,0.45866250000000003
+intra_media,SMPI por defecto,bw,512,25.508531015169538,0.5161549999999999
+intra_media,SMPI por defecto,bw,1024,35.761354167127365,0.62818
+intra_media,SMPI por defecto,bw,2048,64.52859882148853,0.6207
+intra_media,SMPI por defecto,bw,4096,35.95371976007855,0.793255
+intra_media,SMPI por defecto,bw,8192,38.257330643875875,0.994195
+intra_media,SMPI por defecto,bw,16384,121.3875017317294,2.335505
+intra_media,SMPI por defecto,bw,32768,163.16369080425847,4.118175
+intra_media,SMPI por defecto,bw,65536,409.58592685820156,6.657900000000001
+intra_media,SMPI por defecto,bw,131072,361.31847025122715,11.947925
+intra_media,SMPI por defecto,bw,262144,599.4637292227656,22.527975
+intra_media,SMPI por defecto,bw,524288,1143.5260013027494,43.688
+intra_media,SMPI por defecto,bw,1048576,2198.8230707305784,86.00825
+intra_media,SMPI por defecto,bw,2097152,4553.28461484893,170.6485
+intra_media,SMPI por defecto,bw,4194304,8338.575876655,339.93
+intra_media,sin factores,lat,1,0.415,0.100531
+intra_media,sin factores,lat,2,0.415,0.1005625
+intra_media,sin factores,lat,4,0.415,0.10062499999999999
+intra_media,sin factores,lat,8,0.415,0.10075
+intra_media,sin factores,lat,16,0.415,0.101
+intra_media,sin factores,lat,32,0.595,0.1015
+intra_media,sin factores,lat,64,0.615,0.1025
+intra_media,sin factores,lat,128,0.695,0.1045
+intra_media,sin factores,lat,256,0.71,0.1085
+intra_media,sin factores,lat,512,0.88,0.1165
+intra_media,sin factores,lat,1024,1.18,0.1325
+intra_media,sin factores,lat,2048,1.795,0.1645
+intra_media,sin factores,lat,4096,2.6599999999999997,0.2285
+intra_media,sin factores,lat,8192,4.88,0.3565
+intra_media,sin factores,lat,16384,8.195,0.6124999999999999
+intra_media,sin factores,lat,32768,8.545,1.1245
+intra_media,sin factores,lat,65536,10.7,2.1485
+intra_media,sin factores,lat,131072,20.79,4.1965
+intra_media,sin factores,lat,262144,17.13,8.292499999999999
+intra_media,sin factores,lat,524288,27.14,16.4845
+intra_media,sin factores,lat,1048576,38.55,32.8685
+intra_media,sin factores,lat,2097152,70.095,65.6365
+intra_media,sin factores,lat,4194304,137.985,131.17249999999999
+intra_media,sin factores,bw,1,7.856531634046426,0.20191575
+intra_media,sin factores,bw,2,8.38556459483661,0.20199175
+intra_media,sin factores,bw,4,8.142416462247125,0.20214375
+intra_media,sin factores,bw,8,8.068757974331334,0.20244725
+intra_media,sin factores,bw,16,7.883097766599091,0.20305475
+intra_media,sin factores,bw,32,8.762631338483036,0.20426975
+intra_media,sin factores,bw,64,8.74260007081387,0.2066995
+intra_media,sin factores,bw,128,17.366950395039495,0.21155925
+intra_media,sin factores,bw,256,21.48522645461877,0.2212785
+intra_media,sin factores,bw,512,25.508531015169538,0.24071724999999997
+intra_media,sin factores,bw,1024,35.761354167127365,0.279595
+intra_media,sin factores,bw,2048,64.52859882148853,0.35735
+intra_media,sin factores,bw,4096,35.95371976007855,0.5128575
+intra_media,sin factores,bw,8192,38.257330643875875,0.8238774999999999
+intra_media,sin factores,bw,16384,121.3875017317294,1.4459125
+intra_media,sin factores,bw,32768,163.16369080425847,2.689975
+intra_media,sin factores,bw,65536,409.58592685820156,5.178125
+intra_media,sin factores,bw,131072,361.31847025122715,10.154425
+intra_media,sin factores,bw,262144,599.4637292227656,20.107
+intra_media,sin factores,bw,524288,1143.5260013027494,40.01225
+intra_media,sin factores,bw,1048576,2198.8230707305784,79.8225
+intra_media,sin factores,bw,2097152,4553.28461484893,159.44325
+intra_media,sin factores,bw,4194304,8338.575876655,318.685
+intra_media,ajustado,lat,1,0.415,0.41488300000000006
+intra_media,ajustado,lat,2,0.415,0.414917
+intra_media,ajustado,lat,4,0.415,0.4149855
+intra_media,ajustado,lat,8,0.415,0.41512250000000006
+intra_media,ajustado,lat,16,0.415,0.41499699999999995
+intra_media,ajustado,lat,32,0.595,0.595045
+intra_media,ajustado,lat,64,0.615,0.61504
+intra_media,ajustado,lat,128,0.695,0.6950350000000001
+intra_media,ajustado,lat,256,0.71,0.710025
+intra_media,ajustado,lat,512,0.88,0.88
+intra_media,ajustado,lat,1024,1.18,1.17965
+intra_media,ajustado,lat,2048,1.795,1.7947549999999999
+intra_media,ajustado,lat,4096,2.6599999999999997,2.65996
+intra_media,ajustado,lat,8192,4.88,4.880375
+intra_media,ajustado,lat,16384,8.195,8.195200000000002
+intra_media,ajustado,lat,32768,8.545,8.54485
+intra_media,ajustado,lat,65536,10.7,10.700149999999999
+intra_media,ajustado,lat,131072,20.79,20.79375
+intra_media,ajustado,lat,262144,17.13,17.12995
+intra_media,ajustado,lat,524288,27.14,27.140349999999998
+intra_media,ajustado,lat,1048576,38.55,38.55115
+intra_media,ajustado,lat,2097152,70.095,71.89150000000001
+intra_media,ajustado,lat,4194304,137.985,143.78300000000002
+intra_media,ajustado,bw,1,7.856531634046426,8.5243
+intra_media,ajustado,bw,2,8.38556459483661,8.52595
+intra_media,ajustado,bw,4,8.142416462247125,8.52925
+intra_media,ajustado,bw,8,8.068757974331334,8.535900000000002
+intra_media,ajustado,bw,16,7.883097766599091,8.298775
+intra_media,ajustado,bw,32,8.762631338483036,9.176425
+intra_media,ajustado,bw,64,8.74260007081387,9.158025
+intra_media,ajustado,bw,128,17.366950395039495,17.782024999999997
+intra_media,ajustado,bw,256,21.48522645461877,21.8994
+intra_media,ajustado,bw,512,25.508531015169538,25.922250000000002
+intra_media,ajustado,bw,1024,35.761354167127365,36.17375
+intra_media,ajustado,bw,2048,64.52859882148853,64.9425
+intra_media,ajustado,bw,4096,35.95371976007855,36.36775
+intra_media,ajustado,bw,8192,38.257330643875875,38.67125
+intra_media,ajustado,bw,16384,121.3875017317294,121.82625
+intra_media,ajustado,bw,32768,163.16369080425847,163.58375
+intra_media,ajustado,bw,65536,409.58592685820156,410.0275
+intra_media,ajustado,bw,131072,361.31847025122715,361.7525
+intra_media,ajustado,bw,262144,599.4637292227656,599.88
+intra_media,ajustado,bw,524288,1143.5260013027494,1143.715
+intra_media,ajustado,bw,1048576,2198.8230707305784,2198.965
+intra_media,ajustado,bw,2097152,4553.28461484893,4553.575
+intra_media,ajustado,bw,4194304,8338.575876655,8336.2
+intra_samesocket,SMPI por defecto,lat,1,0.1,0.20212100000000002
+intra_samesocket,SMPI por defecto,lat,2,0.1,0.2021595
+intra_samesocket,SMPI por defecto,lat,4,0.1,0.20223649999999999
+intra_samesocket,SMPI por defecto,lat,8,0.1,0.20239050000000003
+intra_samesocket,SMPI por defecto,lat,16,0.1,0.2026985
+intra_samesocket,SMPI por defecto,lat,32,0.13,0.203314
+intra_samesocket,SMPI por defecto,lat,64,0.12,0.2045455
+intra_samesocket,SMPI por defecto,lat,128,0.18,0.2070085
+intra_samesocket,SMPI por defecto,lat,256,0.18,0.2204805
+intra_samesocket,SMPI por defecto,lat,512,0.2,0.2441415
+intra_samesocket,SMPI por defecto,lat,1024,0.23,0.29006299999999996
+intra_samesocket,SMPI por defecto,lat,2048,0.26,0.26700350000000006
+intra_samesocket,SMPI por defecto,lat,4096,0.35,0.3539225
+intra_samesocket,SMPI por defecto,lat,8192,0.5,0.454682
+intra_samesocket,SMPI por defecto,lat,16384,0.9,1.0832249999999999
+intra_samesocket,SMPI por defecto,lat,32768,1.57,1.8168900000000001
+intra_samesocket,SMPI por defecto,lat,65536,2.59,3.34201
+intra_samesocket,SMPI por defecto,lat,131072,4.89,5.5191
+intra_samesocket,SMPI por defecto,lat,262144,17.29,9.873349999999999
+intra_samesocket,SMPI por defecto,lat,524288,26.57,18.581799999999998
+intra_samesocket,SMPI por defecto,lat,1048576,36.57,35.99875
+intra_samesocket,SMPI por defecto,lat,2097152,65.72,70.8325
+intra_samesocket,SMPI por defecto,lat,4194304,130.07,140.50050000000002
+intra_samesocket,SMPI por defecto,bw,1,2.913063268092854,0.4052925
+intra_samesocket,SMPI por defecto,bw,2,2.8125686662272025,0.4053875
+intra_samesocket,SMPI por defecto,bw,4,2.7684654482534876,0.4055725
+intra_samesocket,SMPI por defecto,bw,8,2.8249834473626128,0.4059475
+intra_samesocket,SMPI por defecto,bw,16,2.779511956787275,0.406695
+intra_samesocket,SMPI por defecto,bw,32,2.676074741931269,0.4081925
+intra_samesocket,SMPI por defecto,bw,64,2.8052488836533986,0.41118499999999997
+intra_samesocket,SMPI por defecto,bw,128,4.236153126179654,0.4171675
+intra_samesocket,SMPI por defecto,bw,256,4.647996005628432,0.45866250000000003
+intra_samesocket,SMPI por defecto,bw,512,4.82200747258116,0.5161549999999999
+intra_samesocket,SMPI por defecto,bw,1024,5.539341104436561,0.62818
+intra_samesocket,SMPI por defecto,bw,2048,7.558110702979489,0.6207
+intra_samesocket,SMPI por defecto,bw,4096,19.295866916933495,0.793255
+intra_samesocket,SMPI por defecto,bw,8192,22.15196264628003,0.994195
+intra_samesocket,SMPI por defecto,bw,16384,107.26330132205096,2.335505
+intra_samesocket,SMPI por defecto,bw,32768,148.96682620660067,4.118175
+intra_samesocket,SMPI por defecto,bw,65536,473.2401739827033,6.657900000000001
+intra_samesocket,SMPI por defecto,bw,131072,373.76225845114664,11.947925
+intra_samesocket,SMPI por defecto,bw,262144,594.6980148394332,22.527975
+intra_samesocket,SMPI por defecto,bw,524288,1143.0540618707432,43.688
+intra_samesocket,SMPI por defecto,bw,1048576,2192.301301976567,86.00825
+intra_samesocket,SMPI por defecto,bw,2097152,4871.318294247559,170.6485
+intra_samesocket,SMPI por defecto,bw,4194304,8345.53720408579,339.93
+intra_samesocket,sin factores,lat,1,0.1,0.100531
+intra_samesocket,sin factores,lat,2,0.1,0.1005625
+intra_samesocket,sin factores,lat,4,0.1,0.10062499999999999
+intra_samesocket,sin factores,lat,8,0.1,0.10075
+intra_samesocket,sin factores,lat,16,0.1,0.101
+intra_samesocket,sin factores,lat,32,0.13,0.1015
+intra_samesocket,sin factores,lat,64,0.12,0.1025
+intra_samesocket,sin factores,lat,128,0.18,0.1045
+intra_samesocket,sin factores,lat,256,0.18,0.1085
+intra_samesocket,sin factores,lat,512,0.2,0.1165
+intra_samesocket,sin factores,lat,1024,0.23,0.1325
+intra_samesocket,sin factores,lat,2048,0.26,0.1645
+intra_samesocket,sin factores,lat,4096,0.35,0.2285
+intra_samesocket,sin factores,lat,8192,0.5,0.3565
+intra_samesocket,sin factores,lat,16384,0.9,0.6124999999999999
+intra_samesocket,sin factores,lat,32768,1.57,1.1245
+intra_samesocket,sin factores,lat,65536,2.59,2.1485
+intra_samesocket,sin factores,lat,131072,4.89,4.1965
+intra_samesocket,sin factores,lat,262144,17.29,8.292499999999999
+intra_samesocket,sin factores,lat,524288,26.57,16.4845
+intra_samesocket,sin factores,lat,1048576,36.57,32.8685
+intra_samesocket,sin factores,lat,2097152,65.72,65.6365
+intra_samesocket,sin factores,lat,4194304,130.07,131.17249999999999
+intra_samesocket,sin factores,bw,1,2.913063268092854,0.20191575
+intra_samesocket,sin factores,bw,2,2.8125686662272025,0.20199175
+intra_samesocket,sin factores,bw,4,2.7684654482534876,0.20214375
+intra_samesocket,sin factores,bw,8,2.8249834473626128,0.20244725
+intra_samesocket,sin factores,bw,16,2.779511956787275,0.20305475
+intra_samesocket,sin factores,bw,32,2.676074741931269,0.20426975
+intra_samesocket,sin factores,bw,64,2.8052488836533986,0.2066995
+intra_samesocket,sin factores,bw,128,4.236153126179654,0.21155925
+intra_samesocket,sin factores,bw,256,4.647996005628432,0.2212785
+intra_samesocket,sin factores,bw,512,4.82200747258116,0.24071724999999997
+intra_samesocket,sin factores,bw,1024,5.539341104436561,0.279595
+intra_samesocket,sin factores,bw,2048,7.558110702979489,0.35735
+intra_samesocket,sin factores,bw,4096,19.295866916933495,0.5128575
+intra_samesocket,sin factores,bw,8192,22.15196264628003,0.8238774999999999
+intra_samesocket,sin factores,bw,16384,107.26330132205096,1.4459125
+intra_samesocket,sin factores,bw,32768,148.96682620660067,2.689975
+intra_samesocket,sin factores,bw,65536,473.2401739827033,5.178125
+intra_samesocket,sin factores,bw,131072,373.76225845114664,10.154425
+intra_samesocket,sin factores,bw,262144,594.6980148394332,20.107
+intra_samesocket,sin factores,bw,524288,1143.0540618707432,40.01225
+intra_samesocket,sin factores,bw,1048576,2192.301301976567,79.8225
+intra_samesocket,sin factores,bw,2097152,4871.318294247559,159.44325
+intra_samesocket,sin factores,bw,4194304,8345.53720408579,318.685
+intra_samesocket,ajustado,lat,1,0.1,0.41488300000000006
+intra_samesocket,ajustado,lat,2,0.1,0.414917
+intra_samesocket,ajustado,lat,4,0.1,0.4149855
+intra_samesocket,ajustado,lat,8,0.1,0.41512250000000006
+intra_samesocket,ajustado,lat,16,0.1,0.41499699999999995
+intra_samesocket,ajustado,lat,32,0.13,0.595045
+intra_samesocket,ajustado,lat,64,0.12,0.61504
+intra_samesocket,ajustado,lat,128,0.18,0.6950350000000001
+intra_samesocket,ajustado,lat,256,0.18,0.710025
+intra_samesocket,ajustado,lat,512,0.2,0.88
+intra_samesocket,ajustado,lat,1024,0.23,1.17965
+intra_samesocket,ajustado,lat,2048,0.26,1.7947549999999999
+intra_samesocket,ajustado,lat,4096,0.35,2.65996
+intra_samesocket,ajustado,lat,8192,0.5,4.880375
+intra_samesocket,ajustado,lat,16384,0.9,8.195200000000002
+intra_samesocket,ajustado,lat,32768,1.57,8.54485
+intra_samesocket,ajustado,lat,65536,2.59,10.700149999999999
+intra_samesocket,ajustado,lat,131072,4.89,20.79375
+intra_samesocket,ajustado,lat,262144,17.29,17.12995
+intra_samesocket,ajustado,lat,524288,26.57,27.140349999999998
+intra_samesocket,ajustado,lat,1048576,36.57,38.55115
+intra_samesocket,ajustado,lat,2097152,65.72,71.89150000000001
+intra_samesocket,ajustado,lat,4194304,130.07,143.78300000000002
+intra_samesocket,ajustado,bw,1,2.913063268092854,8.5243
+intra_samesocket,ajustado,bw,2,2.8125686662272025,8.52595
+intra_samesocket,ajustado,bw,4,2.7684654482534876,8.52925
+intra_samesocket,ajustado,bw,8,2.8249834473626128,8.535900000000002
+intra_samesocket,ajustado,bw,16,2.779511956787275,8.298775
+intra_samesocket,ajustado,bw,32,2.676074741931269,9.176425
+intra_samesocket,ajustado,bw,64,2.8052488836533986,9.158025
+intra_samesocket,ajustado,bw,128,4.236153126179654,17.782024999999997
+intra_samesocket,ajustado,bw,256,4.647996005628432,21.8994
+intra_samesocket,ajustado,bw,512,4.82200747258116,25.922250000000002
+intra_samesocket,ajustado,bw,1024,5.539341104436561,36.17375
+intra_samesocket,ajustado,bw,2048,7.558110702979489,64.9425
+intra_samesocket,ajustado,bw,4096,19.295866916933495,36.36775
+intra_samesocket,ajustado,bw,8192,22.15196264628003,38.67125
+intra_samesocket,ajustado,bw,16384,107.26330132205096,121.82625
+intra_samesocket,ajustado,bw,32768,148.96682620660067,163.58375
+intra_samesocket,ajustado,bw,65536,473.2401739827033,410.0275
+intra_samesocket,ajustado,bw,131072,373.76225845114664,361.7525
+intra_samesocket,ajustado,bw,262144,594.6980148394332,599.88
+intra_samesocket,ajustado,bw,524288,1143.0540618707432,1143.715
+intra_samesocket,ajustado,bw,1048576,2192.301301976567,2198.965
+intra_samesocket,ajustado,bw,2097152,4871.318294247559,4553.575
+intra_samesocket,ajustado,bw,4194304,8345.53720408579,8336.2
+intra_crosssocket,SMPI por defecto,lat,1,0.73,0.20212100000000002
+intra_crosssocket,SMPI por defecto,lat,2,0.73,0.2021595
+intra_crosssocket,SMPI por defecto,lat,4,0.73,0.20223649999999999
+intra_crosssocket,SMPI por defecto,lat,8,0.73,0.20239050000000003
+intra_crosssocket,SMPI por defecto,lat,16,0.73,0.2026985
+intra_crosssocket,SMPI por defecto,lat,32,1.06,0.203314
+intra_crosssocket,SMPI por defecto,lat,64,1.11,0.2045455
+intra_crosssocket,SMPI por defecto,lat,128,1.21,0.2070085
+intra_crosssocket,SMPI por defecto,lat,256,1.24,0.2204805
+intra_crosssocket,SMPI por defecto,lat,512,1.56,0.2441415
+intra_crosssocket,SMPI por defecto,lat,1024,2.13,0.29006299999999996
+intra_crosssocket,SMPI por defecto,lat,2048,3.33,0.26700350000000006
+intra_crosssocket,SMPI por defecto,lat,4096,4.97,0.3539225
+intra_crosssocket,SMPI por defecto,lat,8192,9.26,0.454682
+intra_crosssocket,SMPI por defecto,lat,16384,15.49,1.0832249999999999
+intra_crosssocket,SMPI por defecto,lat,32768,15.52,1.8168900000000001
+intra_crosssocket,SMPI por defecto,lat,65536,18.81,3.34201
+intra_crosssocket,SMPI por defecto,lat,131072,36.69,5.5191
+intra_crosssocket,SMPI por defecto,lat,262144,16.97,9.873349999999999
+intra_crosssocket,SMPI por defecto,lat,524288,27.71,18.581799999999998
+intra_crosssocket,SMPI por defecto,lat,1048576,40.53,35.99875
+intra_crosssocket,SMPI por defecto,lat,2097152,74.47,70.8325
+intra_crosssocket,SMPI por defecto,lat,4194304,145.9,140.50050000000002
+intra_crosssocket,SMPI por defecto,bw,1,12.799999999999999,0.4052925
+intra_crosssocket,SMPI por defecto,bw,2,13.95856052344602,0.4053875
+intra_crosssocket,SMPI por defecto,bw,4,13.516367476240761,0.4055725
+intra_crosssocket,SMPI por defecto,bw,8,13.312532501300053,0.4059475
+intra_crosssocket,SMPI por defecto,bw,16,12.986683576410908,0.406695
+intra_crosssocket,SMPI por defecto,bw,32,14.849187935034802,0.4081925
+intra_crosssocket,SMPI por defecto,bw,64,14.67995125797434,0.41118499999999997
+intra_crosssocket,SMPI por defecto,bw,128,30.497747663899336,0.4171675
+intra_crosssocket,SMPI por defecto,bw,256,38.3224569036091,0.45866250000000003
+intra_crosssocket,SMPI por defecto,bw,512,46.19505455775791,0.5161549999999999
+intra_crosssocket,SMPI por defecto,bw,1024,65.98336722981817,0.62818
+intra_crosssocket,SMPI por defecto,bw,2048,121.49908693999758,0.6207
+intra_crosssocket,SMPI por defecto,bw,4096,52.6115726032236,0.793255
+intra_crosssocket,SMPI por defecto,bw,8192,54.36269864147172,0.994195
+intra_crosssocket,SMPI por defecto,bw,16384,135.51170214140785,2.335505
+intra_crosssocket,SMPI por defecto,bw,32768,177.36055540191623,4.118175
+intra_crosssocket,SMPI por defecto,bw,65536,345.93167973369975,6.657900000000001
+intra_crosssocket,SMPI por defecto,bw,131072,348.8746820513076,11.947925
+intra_crosssocket,SMPI por defecto,bw,262144,604.229443606098,22.527975
+intra_crosssocket,SMPI por defecto,bw,524288,1143.9979407347555,43.688
+intra_crosssocket,SMPI por defecto,bw,1048576,2205.344839484589,86.00825
+intra_crosssocket,SMPI por defecto,bw,2097152,4235.250935450301,170.6485
+intra_crosssocket,SMPI por defecto,bw,4194304,8331.614549224212,339.93
+intra_crosssocket,sin factores,lat,1,0.73,0.100531
+intra_crosssocket,sin factores,lat,2,0.73,0.1005625
+intra_crosssocket,sin factores,lat,4,0.73,0.10062499999999999
+intra_crosssocket,sin factores,lat,8,0.73,0.10075
+intra_crosssocket,sin factores,lat,16,0.73,0.101
+intra_crosssocket,sin factores,lat,32,1.06,0.1015
+intra_crosssocket,sin factores,lat,64,1.11,0.1025
+intra_crosssocket,sin factores,lat,128,1.21,0.1045
+intra_crosssocket,sin factores,lat,256,1.24,0.1085
+intra_crosssocket,sin factores,lat,512,1.56,0.1165
+intra_crosssocket,sin factores,lat,1024,2.13,0.1325
+intra_crosssocket,sin factores,lat,2048,3.33,0.1645
+intra_crosssocket,sin factores,lat,4096,4.97,0.2285
+intra_crosssocket,sin factores,lat,8192,9.26,0.3565
+intra_crosssocket,sin factores,lat,16384,15.49,0.6124999999999999
+intra_crosssocket,sin factores,lat,32768,15.52,1.1245
+intra_crosssocket,sin factores,lat,65536,18.81,2.1485
+intra_crosssocket,sin factores,lat,131072,36.69,4.1965
+intra_crosssocket,sin factores,lat,262144,16.97,8.292499999999999
+intra_crosssocket,sin factores,lat,524288,27.71,16.4845
+intra_crosssocket,sin factores,lat,1048576,40.53,32.8685
+intra_crosssocket,sin factores,lat,2097152,74.47,65.6365
+intra_crosssocket,sin factores,lat,4194304,145.9,131.17249999999999
+intra_crosssocket,sin factores,bw,1,12.799999999999999,0.20191575
+intra_crosssocket,sin factores,bw,2,13.95856052344602,0.20199175
+intra_crosssocket,sin factores,bw,4,13.516367476240761,0.20214375
+intra_crosssocket,sin factores,bw,8,13.312532501300053,0.20244725
+intra_crosssocket,sin factores,bw,16,12.986683576410908,0.20305475
+intra_crosssocket,sin factores,bw,32,14.849187935034802,0.20426975
+intra_crosssocket,sin factores,bw,64,14.67995125797434,0.2066995
+intra_crosssocket,sin factores,bw,128,30.497747663899336,0.21155925
+intra_crosssocket,sin factores,bw,256,38.3224569036091,0.2212785
+intra_crosssocket,sin factores,bw,512,46.19505455775791,0.24071724999999997
+intra_crosssocket,sin factores,bw,1024,65.98336722981817,0.279595
+intra_crosssocket,sin factores,bw,2048,121.49908693999758,0.35735
+intra_crosssocket,sin factores,bw,4096,52.6115726032236,0.5128575
+intra_crosssocket,sin factores,bw,8192,54.36269864147172,0.8238774999999999
+intra_crosssocket,sin factores,bw,16384,135.51170214140785,1.4459125
+intra_crosssocket,sin factores,bw,32768,177.36055540191623,2.689975
+intra_crosssocket,sin factores,bw,65536,345.93167973369975,5.178125
+intra_crosssocket,sin factores,bw,131072,348.8746820513076,10.154425
+intra_crosssocket,sin factores,bw,262144,604.229443606098,20.107
+intra_crosssocket,sin factores,bw,524288,1143.9979407347555,40.01225
+intra_crosssocket,sin factores,bw,1048576,2205.344839484589,79.8225
+intra_crosssocket,sin factores,bw,2097152,4235.250935450301,159.44325
+intra_crosssocket,sin factores,bw,4194304,8331.614549224212,318.685
+intra_crosssocket,ajustado,lat,1,0.73,0.41488300000000006
+intra_crosssocket,ajustado,lat,2,0.73,0.414917
+intra_crosssocket,ajustado,lat,4,0.73,0.4149855
+intra_crosssocket,ajustado,lat,8,0.73,0.41512250000000006
+intra_crosssocket,ajustado,lat,16,0.73,0.41499699999999995
+intra_crosssocket,ajustado,lat,32,1.06,0.595045
+intra_crosssocket,ajustado,lat,64,1.11,0.61504
+intra_crosssocket,ajustado,lat,128,1.21,0.6950350000000001
+intra_crosssocket,ajustado,lat,256,1.24,0.710025
+intra_crosssocket,ajustado,lat,512,1.56,0.88
+intra_crosssocket,ajustado,lat,1024,2.13,1.17965
+intra_crosssocket,ajustado,lat,2048,3.33,1.7947549999999999
+intra_crosssocket,ajustado,lat,4096,4.97,2.65996
+intra_crosssocket,ajustado,lat,8192,9.26,4.880375
+intra_crosssocket,ajustado,lat,16384,15.49,8.195200000000002
+intra_crosssocket,ajustado,lat,32768,15.52,8.54485
+intra_crosssocket,ajustado,lat,65536,18.81,10.700149999999999
+intra_crosssocket,ajustado,lat,131072,36.69,20.79375
+intra_crosssocket,ajustado,lat,262144,16.97,17.12995
+intra_crosssocket,ajustado,lat,524288,27.71,27.140349999999998
+intra_crosssocket,ajustado,lat,1048576,40.53,38.55115
+intra_crosssocket,ajustado,lat,2097152,74.47,71.89150000000001
+intra_crosssocket,ajustado,lat,4194304,145.9,143.78300000000002
+intra_crosssocket,ajustado,bw,1,12.799999999999999,8.5243
+intra_crosssocket,ajustado,bw,2,13.95856052344602,8.52595
+intra_crosssocket,ajustado,bw,4,13.516367476240761,8.52925
+intra_crosssocket,ajustado,bw,8,13.312532501300053,8.535900000000002
+intra_crosssocket,ajustado,bw,16,12.986683576410908,8.298775
+intra_crosssocket,ajustado,bw,32,14.849187935034802,9.176425
+intra_crosssocket,ajustado,bw,64,14.67995125797434,9.158025
+intra_crosssocket,ajustado,bw,128,30.497747663899336,17.782024999999997
+intra_crosssocket,ajustado,bw,256,38.3224569036091,21.8994
+intra_crosssocket,ajustado,bw,512,46.19505455775791,25.922250000000002
+intra_crosssocket,ajustado,bw,1024,65.98336722981817,36.17375
+intra_crosssocket,ajustado,bw,2048,121.49908693999758,64.9425
+intra_crosssocket,ajustado,bw,4096,52.6115726032236,36.36775
+intra_crosssocket,ajustado,bw,8192,54.36269864147172,38.67125
+intra_crosssocket,ajustado,bw,16384,135.51170214140785,121.82625
+intra_crosssocket,ajustado,bw,32768,177.36055540191623,163.58375
+intra_crosssocket,ajustado,bw,65536,345.93167973369975,410.0275
+intra_crosssocket,ajustado,bw,131072,348.8746820513076,361.7525
+intra_crosssocket,ajustado,bw,262144,604.229443606098,599.88
+intra_crosssocket,ajustado,bw,524288,1143.9979407347555,1143.715
+intra_crosssocket,ajustado,bw,1048576,2205.344839484589,2198.965
+intra_crosssocket,ajustado,bw,2097152,4235.250935450301,4553.575
+intra_crosssocket,ajustado,bw,4194304,8331.614549224212,8336.2

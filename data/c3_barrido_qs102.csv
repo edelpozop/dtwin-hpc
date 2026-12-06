@@ -1,0 +1,9 @@
+app,procesos_por_nodo,nodos,colocacion,lista_nodos,simulado_s,horas_nodo,tiempo_simulacion_s
+quicksilver,16,32,compact,srv01 srv02 srv03 srv04 srv05 srv06 srv07 srv08 srv09 srv10 srv11 srv12 srv13 srv14 srv15 srv16 srv17 srv18 srv19 srv20 srv21 srv22 srv23 srv24 srv26 srv27 srv28 srv29 srv30 srv32 srv33 srv34,315.437,2.8038844444444444,1820.6674956618808
+quicksilver,16,32,spread,srv01 srv02 srv03 srv04 srv05 srv06 srv07 srv08 srv09 srv10 srv23 srv24 srv26 srv27 srv28 srv29 srv30 srv32 srv33 srv101 srv102 srv103 srv104 srv134 srv135 srv136 srv137 srv138 srv139 srv140 srv141 srv142,315.438,2.8038933333333333,1820.8984513059258
+quicksilver,32,16,compact,srv01 srv02 srv03 srv04 srv05 srv06 srv07 srv08 srv09 srv10 srv11 srv12 srv13 srv14 srv15 srv16,369.305,1.6413555555555557,1986.509319957113
+quicksilver,32,16,spread,srv01 srv02 srv03 srv04 srv23 srv24 srv26 srv27 srv101 srv102 srv103 srv104 srv134 srv135 srv136 srv137,369.306,1.64136,2011.8153286720626
+quicksilver,64,8,compact,srv01 srv02 srv03 srv04 srv05 srv06 srv07 srv08,398.856,0.8863466666666666,2574.443573828088
+quicksilver,64,8,spread,srv01 srv02 srv23 srv24 srv101 srv102 srv134 srv135,398.857,0.886348888888889,2512.5213158940896
+quicksilver,128,4,compact,srv01 srv02 srv03 srv04,428.692,0.47632444444444444,3631.732028670842
+quicksilver,128,4,spread,srv01 srv23 srv101 srv134,428.693,0.47632555555555556,3594.413297786843

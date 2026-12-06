@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# Private / local material (never published)
+# ---------------------------------------------------------------------------
+# Lab notebook, reports, article drafts and archived earlier stages of the project
+historial/
+# Private cluster settings for scripts/c3*.sh (user@host, local log directories)
+.c3.env
+# Raw measurements of the cluster runs (published separately as an archive) and
+# results written on the cluster
+measurements
+measurements/
+c3/results/
+c3/logs/*
+!c3/logs/.keep
+# Command logs and cost ledger of scripts/c3*.sh
+logs/
+
+# ---------------------------------------------------------------------------
+# Generated files
+# ---------------------------------------------------------------------------
+# Build directories (make, make tools, make native, scripts/build_*.sh, c3 jobs)
+build/
+build-*/
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+# Platforms are generated from the presets in dtwin/platforms.py (python -m dtwin platform)
+platforms/*
+!platforms/.gitkeep
+*.topo.npz
+*.links.npz
+# Traces (tens of GB) and other outputs of the experiments
+traces/
+results/
+models/
+# Inputs and third-party sources downloaded by scripts/build_*.sh
+third_party/
+inputs/
+
+# ---------------------------------------------------------------------------
+# Editors, OS, LaTeX
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+*.aux
+*.log
+*.out
+*.synctex.gz
