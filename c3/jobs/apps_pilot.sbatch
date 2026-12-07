@@ -1,14 +1,14 @@
 #!/bin/bash
 # =============================================================================
-# fase5_piloto.sbatch – Phase 5 pilot: size the real applications (512 ranks)
+# apps_pilot.sbatch – Phase 5 pilot: size the real applications (512 ranks)
 # =============================================================================
 # Every app of c3/apps.sh with 512 ranks at 128 (4 nodes) and 32 (16 nodes) ranks per
 # node, consecutive nodes, r/2 per socket, timed with libmpi_timer (MPI_Init ->
 # MPI_Finalize). Used to choose the sizes of phase 5 (runs of 30-90 s).
-#   sbatch --nodelist=<16 nodes> c3/jobs/fase5_piloto.sbatch
+#   sbatch --nodelist=<16 nodes> c3/jobs/apps_pilot.sbatch
 # Output: c3/results/fase5-piloto-<jobid>/tiempos.csv and <app>-<r>.out
 # =============================================================================
-#SBATCH --job-name=dtwin-f5-piloto
+#SBATCH --job-name=dtwin-apps-pilot
 #SBATCH --partition=cpu
 #SBATCH --nodes=16
 #SBATCH --exclusive

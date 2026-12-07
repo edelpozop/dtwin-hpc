@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""c3_barrido.py – Placement sweep with the twin: what it would recommend
+"""c3_sweep.py – Placement sweep with the twin: what it would recommend
 
-For each application (512 ranks) the twin of c3_fase5.py (trace at 128 per node, compute
+For each application (512 ranks) the twin of c3_apps.py (trace at 128 per node, compute
 profile from 128/32/16, EXTRA_FACTORS) predicts the run time of every combination of
   ranks per node  RPNS (default 128 64 32 16 -> 4, 8, 16, 32 nodes)
   placement       compact: nodes in pool order (fills one leaf switch, then the next)
@@ -10,9 +10,9 @@ over a pool of nodes that can actually be allocated (POOL, default the cpu nodes
 were up on 2026-12-04: srv01-24,26-30,32-40,101-104,134-145), so that the recommended
 configurations can be run on the C3 to check them. For each app it prints the time and
 the cost in node-hours (nodes x time) and the configuration with the lowest of each.
-  MEAS_ROOT=c3/results TRACE_ROOT=$DTWIN_DATA EXTRA_FACTORS=c3/factores/occ-{app}.json \\
-      APPS="pennant amg quicksilver gromacs" .venv/bin/python experiments/c3_barrido.py
-Output: data/c3_barrido<OUT_TAG>.csv (app, rpn, nodes, placement, node list,
+  MEAS_ROOT=c3/results TRACE_ROOT=$DTWIN_DATA EXTRA_FACTORS=c3/factors/occ-{app}.json \\
+      APPS="pennant amg quicksilver gromacs" .venv/bin/python experiments/c3_sweep.py
+Output: data/c3_sweep<OUT_TAG>.csv (app, rpn, nodes, placement, node list,
 simulated s, node-hours, wall s of the simulation).
 """
 import csv
@@ -22,7 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import c3_fase5 as f5  # noqa: E402  (reads MEAS_ROOT, TRACE_ROOT, EXTRA_FACTORS, WORKERS...)
+import c3_apps as f5  # noqa: E402  (reads MEAS_ROOT, TRACE_ROOT, EXTRA_FACTORS, WORKERS...)
 
 NP = 512
 RPNS = [int(x) for x in os.environ.get("RPNS", "128 64 32 16").split()]
@@ -54,7 +54,7 @@ def choose(pool: list[int], n: int, placement: str) -> list[int]:
 
 def main():
     pool = expand(POOL)
-    plat = f5.ROOT / "platforms" / "fase5-c3-uc3m.xml"
+    plat = f5.ROOT / "platforms" / "apps-c3-uc3m.xml"
     f5.preset("c3-uc3m").write(plat)
     jobs, keys = [], []
     for app in f5.APPS:
@@ -64,7 +64,7 @@ def main():
             continue
         comp = {r: f5.mean_compute(t) for r, t in tr.items() if t is not None}
         prof = ";".join(f"{r}:{comp[r] / comp[128]:.4f}" for r in sorted(comp))
-        print(f"{app}: perfil {prof}", flush=True)
+        print(f"{app}: profile {prof}", flush=True)
         base = f5.scale_reductions(tr[128], f5.C3_REDUCE_FACTOR)
         for rpn in RPNS:
             n = NP // rpn
@@ -88,7 +88,7 @@ def main():
             print(f"  {app} r{rpn} {n} nodes {pl}: simulated {t:.3f} s, {n * t / 3600:.4f} node-h, "
                   f"wall {x.wall:.0f} s", flush=True)
     rows.sort()
-    out = f5.DATOS / f"c3_barrido{f5.OUT_TAG}.csv"
+    out = f5.DATOS / f"c3_sweep{f5.OUT_TAG}.csv"
     with open(out, "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["app", "procesos_por_nodo", "nodos", "colocacion", "lista_nodos", "simulado_s",

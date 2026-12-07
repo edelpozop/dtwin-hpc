@@ -269,7 +269,7 @@ PRESETS["c3-uc3m-v0"] = fat_tree("2;15,6;1,2;1,8", **_C3_V0)
 PRESETS["c3-uc3m-v0-2to1"] = fat_tree("2;15,6;1,2;1,4", **_C3_V0)
 
 # v1 (2026-11-30): calibrated with measurements on C3 (phases 0 and 2a;
-# fitting in experiments/c3_calibracion.py).
+# fitting in experiments/c3_calibration.py).
 #   - Slurm topology: 4 CPU leaf switches (s0: srv01-22, s1: srv23-40,
 #     s3: srv101-122, s4: srv123-145) under one top level -> 85 nodes.
 #     node-0..21 = srv01-22, node-22..39 = srv23-40, node-40..61 = srv101-122,
@@ -304,11 +304,11 @@ _C3 = dict(speed="12.9Gf", cores=128, bw="12.5GBps", lat="0.73us", sharing="SPLI
 C3_CABLES = ";".join([",".join(["25"] * 7)] * 3 + ["12.5," + ",".join(["25"] * 6)])
 # Shared memory bandwidth of a node for intra-node messages: 64 pairs measured 807 GB/s
 # in total with 1 MB messages (net-node-64099), divided by the intra-node bandwidth
-# factor (0.912) so that the simulated aggregate matches (experiments/c3_fase2b.py).
+# factor (0.912) so that the simulated aggregate matches (experiments/c3_uplinks_node.py).
 C3_NODE_MEM_BW = "885GBps"
 # SMPI collective algorithms for the C3, chosen against osu_* measured with HPC-X's
 # default collectives (UCC) at 256 and 1024 ranks and 8-128 ranks per node
-# (experiments/c3_colectivas.py; median |error| over sizes and placements):
+# (experiments/c3_collectives.py; median |error| over sizes and placements):
 #   allreduce mvapich2_rs 63 % (2.5-4x too fast from 16 kB without C3_REDUCE_FACTOR),
 #   alltoall ring 32 %, bcast binomial_tree 41 %, allgather rdb 97 % (UCC uses shared-
 #   memory segments inside the node that point-to-point simulation cannot represent).
@@ -330,15 +330,15 @@ PRESETS["c3-uc3m"] = tree(C3_LEAVES, **_C3, node_mem_bw=C3_NODE_MEM_BW)
 # routing tables are not available; with D-mod-K the cable at 100 Gb/s is shared by
 # several destinations and the model is 24-37 % pessimistic in phase 2b).
 PRESETS["c3-uc3m-cables"] = tree(C3_LEAVES, **_C3, node_mem_bw=C3_NODE_MEM_BW, cables=C3_CABLES)
-# Fitted to osu_latency + osu_bw (experiments/c3_calibracion.py, values in
-# data/c3_factores.txt), different between hosts and inside a host:
+# Fitted to osu_latency + osu_bw (experiments/c3_calibration.py, values in
+# data/c3_factors.txt), different between hosts and inside a host:
 #   lat/lat_local  piecewise latency factor (one segment per measured size)
 #   bw/bw_local    bandwidth factor of the wire (streaming), same for every size
 #   ois/ois_local  CPU cost of MPI_Isend in the sender, a + b*size seconds
 # Use with dtwin.simulate(..., factors=C3_FACTORS) (needs build-tools/dtwin_replay).
 #   a2a_bruck      compact alltoalls with blocks <= this size use Bruck's algorithm:
 #                  closer to the production alltoall for small blocks (64 B: 44 % vs
-#                  158 % mean error; 1 KB: 19 % vs 34 %, 256 processes, c3_colectivas.csv)
+#                  158 % mean error; 1 KB: 19 % vs 34 %, 256 processes, c3_collectives.csv)
 #                  and far fewer simulated messages (added 2 Dec 2026)
 C3_FACTORS: dict[str, str] = {
     "lat": "0:1.01;24:1.031;32:1.116;48:1.2;80:1.235;144:1.646;272:1.666;528:1.963;1040:2.512;2064:3.562;4112:5.217;8208:7.125;16400:12.35;32784:19.21;65552:30.58;131088:24.95;262160:7.59;524304:8.26;1048592:3.423;2097168:0",

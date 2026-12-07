@@ -1,6 +1,6 @@
 #!/bin/bash
 # =============================================================================
-# fase5.sbatch – Phase 5: real applications at scale, one placement per job
+# apps.sbatch – Phase 5: real applications at scale, one placement per job
 # =============================================================================
 # Runs every app of c3/apps.sh with NP ranks and RPN ranks per node on the allocated
 # nodes, in the order given by --nodelist (ranks 0..RPN-1 on the first node, ...),
@@ -17,11 +17,11 @@
 # Trace guards (after the QE incident of 2026-12-01, ~285 GB per trace): a trace is
 # only captured if Lustre has >= MIN_FREE_GB free (400), polling is not recorded
 # (DTWIN_POLL=drop) and a trace larger than MAX_TRACE_GB (30) is deleted.
-#   sbatch --nodelist=srv[01-04] --nodes=4 --export=ALL,RPN=128,LABEL=r128,TRACE=1 c3/jobs/fase5.sbatch
+#   sbatch --nodelist=srv[01-04] --nodes=4 --export=ALL,RPN=128,LABEL=r128,TRACE=1 c3/jobs/apps.sbatch
 # Output: c3/results/fase5-<LABEL>-<jobid>/ (tiempos.csv, nodes.txt, outputs);
 #         traces in $DTWIN_DATA/fase5-<LABEL>-<jobid>/trace-<app> (Lustre).
 # =============================================================================
-#SBATCH --job-name=dtwin-fase5
+#SBATCH --job-name=dtwin-apps
 #SBATCH --partition=cpu
 #SBATCH --exclusive
 #SBATCH --time=02:00:00

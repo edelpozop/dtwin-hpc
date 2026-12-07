@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """c3_occfactors.py – Occupancy-dependent dtwin_replay factors of each application
 
-From cheap runs without trace (fase5.sbatch with STATS=1: real time per MPI function,
+From cheap runs without trace (apps.sbatch with STATS=1: real time per MPI function,
 c3/results/fase5-<label>-<job>/mpistats-<app>/) and from the scheduler statistics of
 c3/jobs/sched.sbatch (data/c3_sched.csv) it writes, per application, the
 factors that complete the occupancy profile of the twin:
@@ -15,7 +15,7 @@ factors that complete the occupancy profile of the twin:
              c3/bench/progress.c halo). Occupancies <= REF get 0;
   noise      preemptions of a full node (DTWIN_NOISE "100:rate:duration"), from the
              run_delay of the ranks at 128 per node.
-Output: c3/factores/occ-<app>.json (EXTRA_FACTORS of c3_fase5.py) and a summary.
+Output: c3/factors/occ-<app>.json (EXTRA_FACTORS of c3_apps.py) and a summary.
   python3 experiments/c3_occfactors.py measurements/fase5-f-r*-* measurements/fase5-g-r*-*
 """
 import csv
@@ -55,7 +55,7 @@ def main():
         for r in csv.DictReader(sched.open()):
             if int(r["procesos_por_nodo"]) == 128:
                 noise[r["app"]] = (float(r["expulsiones_s"]), float(r["expulsion_media_ms"]) * 1e-3)
-    out = ROOT / "c3/factores"
+    out = ROOT / "c3/factors"
     out.mkdir(parents=True, exist_ok=True)
     for app in sorted(set(costs) | set(noise)):
         f = {}

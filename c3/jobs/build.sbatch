@@ -82,4 +82,4 @@ mpirun -np 4 --oversubscribe --bind-to none -x LD_PRELOAD=$PWD/build-native/libd
 # 5c. OSU benchmarks available
 ls "$OSU_DIR" | tr '\n' ' '; echo
 rm -rf "$T"
-echo "== fase 1 completada $(date)"
+echo "== build finished $(date)"

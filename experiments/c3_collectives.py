@@ -10,8 +10,8 @@ smpi/coll-selector:ompi is not used: in SMPI 4.1 replay some of the algorithms i
 (bcast ompi_split_bintree) end with "free(): invalid pointer", like the SMP_*, mvapich2
 and arrival_pattern_aware ones.
 
-Outputs: data/c3_colectivas.csv, results/tables/c3_colectivas.tex.
-Usage: .venv/bin/python experiments/c3_colectivas.py
+Outputs: data/c3_collectives.csv, results/tables/c3_collectives.tex.
+Usage: .venv/bin/python experiments/c3_collectives.py
 """
 from __future__ import annotations
 
@@ -126,7 +126,7 @@ def main():
             continue
         t = (t - sim[("barrier", np_, r, 0, "")]) / REPS
         rows.append([coll, np_, r, s, alg, t] + [osu(coll, st, np_, r).get(s, np.nan) for st in ("ucc", "tuned")])
-    with open(DATOS / "c3_colectivas.csv", "w", newline="") as f:
+    with open(DATOS / "c3_collectives.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["colectiva", "procesos", "procesos_por_nodo", "bytes", "algoritmo", "simulado_s", "ucc_s",
                     "tuned_s"])
@@ -160,7 +160,7 @@ def report(rows):
         lines.append(r"\midrule")
     lines[-1] = r"\bottomrule"
     lines.append(r"\end{tabular}")
-    (TABLAS / "c3_colectivas.tex").write_text("\n".join(lines).replace("\\,\\%", "\\,\\%") + "\n")
+    (TABLAS / "c3_collectives.tex").write_text("\n".join(lines).replace("\\,\\%", "\\,\\%") + "\n")
     print("\nbest algorithm per collective:", best)
     for coll, alg in best.items():
         print(f"\n{coll} with {alg}: simulated / UCC (us)")

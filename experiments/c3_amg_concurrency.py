@@ -6,8 +6,8 @@ flows and every event re-solves them all, so the replay slows down without end. 
 option maxmin/concurrency-limit caps the flows that share a resource at once (the rest
 wait their turn), much like a NIC that only progresses a bounded number of messages.
 This script measures, per limit, the simulated time (vs the measured 14.30 s) and the
-wall-clock cost. Run on a C3 compute node (simular_fase5-like job):
-  TRACE=$DTWIN_DATA/fase5-d-r128-64574/trace-amg .venv/bin/python -u experiments/c3_amg_concurrencia.py
+wall-clock cost. Run on a C3 compute node (simulate_apps-like job):
+  TRACE=$DTWIN_DATA/fase5-d-r128-64574/trace-amg .venv/bin/python -u experiments/c3_amg_concurrency.py
 """
 from __future__ import annotations
 

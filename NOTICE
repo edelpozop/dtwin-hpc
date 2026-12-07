@@ -1,0 +1,8 @@
+dtwin-hpc
+Copyright 2026 Elias Del Pozo Puñal
+
+This product includes software developed by Elias Del Pozo Puñal.
+
+It links against SimGrid (https://simgrid.org), distributed under the GNU LGPL 2.1.
+The main() function of tools/dtwin_replay.cpp follows SimGrid's
+src/smpi/smpi_replay_main.cpp (Copyright (c) 2018-2025 The SimGrid Team, GNU LGPL 2.1).

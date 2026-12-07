@@ -131,29 +131,29 @@ C3_HOST=user@login.cluster.example
 3. **Calibrate point-to-point communication.** `c3/jobs/net_pairs.sbatch`,
    `net_node.sbatch`, `net_uplink.sbatch` and `net_congestion.sbatch` run the OSU
    benchmarks between pairs of nodes, inside a node and across leaves. Then
-   `experiments/c3_calibracion.py` fits the latency factors, the bandwidth factor and the
+   `experiments/c3_calibration.py` fits the latency factors, the bandwidth factor and the
    CPU cost of each send, separately inside and between nodes (`C3_FACTORS`), and
-   `experiments/c3_fase2b.py` checks the uplinks and the memory of the node.
+   `experiments/c3_uplinks_node.py` checks the uplinks and the memory of the node.
 4. **Choose the collective algorithms.** `c3/jobs/coll.sbatch` measures the collectives
-   of the production MPI and `experiments/c3_colectivas.py` picks the SMPI algorithm
+   of the production MPI and `experiments/c3_collectives.py` picks the SMPI algorithm
    that reproduces each one (`C3_SMPI_CFG`, `C3_REDUCE_FACTOR`).
 5. **Trace the application** at 128, 32 and 16 processes per node
-   (`c3/jobs/fase5.sbatch` with `TRACE=1`). The trace at full nodes is the one the twin
+   (`c3/jobs/apps.sbatch` with `TRACE=1`). The trace at full nodes is the one the twin
    replays; the other two give the **occupancy profile** f(n), the compute time per
-   process as a function of the processes per node (`experiments/c3_fase5.py`).
+   process as a function of the processes per node (`experiments/c3_apps.py`).
 6. **Measure the full-node effects** without traces: OS preemptions
    (`c3/jobs/sched.sbatch` + `experiments/c3_sched.py`) and the extra CPU time of
-   `MPI_Isend`/`MPI_Irecv` (`fase5.sbatch` with `STATS=1` + `experiments/c3_occfactors.py`),
-   written to `c3/factores/occ-<app>.json`.
-7. **Predict.** `experiments/c3_fase5.py` compares the twin with measured placements;
-   `experiments/c3_barrido.py` sweeps processes per node and node choices and reports the
-   fastest and the cheapest configuration; `experiments/c3_curva16.py` predicts how many
-   processes to start on a fixed allocation; `experiments/c3_politicas.py` compares the
+   `MPI_Isend`/`MPI_Irecv` (`apps.sbatch` with `STATS=1` + `experiments/c3_occfactors.py`),
+   written to `c3/factors/occ-<app>.json`.
+7. **Predict.** `experiments/c3_apps.py` compares the twin with measured placements;
+   `experiments/c3_sweep.py` sweeps processes per node and node choices and reports the
+   fastest and the cheapest configuration; `experiments/c3_curve.py` predicts how many
+   processes to start on a fixed allocation; `experiments/c3_policies.py` compares the
    choice of the twin with the Slurm default and a fixed spreading rule.
 
 Simulations of 512 or more processes take minutes to an hour each and several GB of
 memory; on the C3 they run as cheap single-node jobs
-(`SCRIPT=<script> sbatch c3/jobs/simular_parcial.sbatch`).
+(`SCRIPT=<script> sbatch c3/jobs/simulate.sbatch`).
 
 ## Reproducing the results of the paper
 
@@ -165,16 +165,16 @@ regenerated with the jobs in `c3/jobs/`.
 
 | Paper | Script | Data |
 |---|---|---|
-| Network calibration | `experiments/c3_calibracion.py`, `c3_fase2b.py` | `data/c3_calibracion_*.csv`, `c3_fase2b_*.csv`, `c3_factores.txt` |
-| Collectives | `experiments/c3_colectivas.py` | `data/c3_colectivas.csv` |
-| Occupancy profile (synthetic apps) | `experiments/c3_fase4.py` | `data/c3_fase4*.csv`, `c3_perfil_ocupacion.csv` |
-| Full nodes: preemptions and per-call cost | `experiments/c3_sched.py`, `c3_occfactors.py`, `c3_mpistats.py` | `data/c3_sched.csv`, `c3/factores/` |
-| Tracer overhead | `experiments/c3_sobrecoste.py` | `data/c3_sobrecoste_trazador.csv` |
-| Applications with 512 processes | `experiments/c3_fase5.py` | `data/c3_fase5*.csv` |
-| Choosing a configuration | `experiments/c3_barrido.py` | `data/c3_barrido*.csv` |
-| 1024 processes | `experiments/c3_fase5.py` (`BATCH=p1024-`) | `data/c3_fase5_p1024*.csv` |
-| Fixed allocation (16 and 8 nodes) | `experiments/c3_curva16.py` | `data/c3_curva16*.csv`, `c3_curva8.csv` |
-| Comparison with simple policies | `experiments/c3_politicas.py` | `data/c3_politicas.csv` |
+| Network calibration | `experiments/c3_calibration.py`, `c3_uplinks_node.py` | `data/c3_calibration_*.csv`, `c3_uplinks.csv`, `c3_node_memory.csv`, `c3_factors.txt` |
+| Collectives | `experiments/c3_collectives.py` | `data/c3_collectives.csv` |
+| Occupancy profile (synthetic apps) | `experiments/c3_synthetic.py` | `data/c3_synthetic*.csv`, `c3_occupancy_profile.csv` |
+| Full nodes: preemptions and per-call cost | `experiments/c3_sched.py`, `c3_occfactors.py`, `c3_mpistats.py` | `data/c3_sched.csv`, `c3/factors/` |
+| Tracer overhead | `experiments/c3_tracer_overhead.py` | `data/c3_tracer_overhead.csv` |
+| Applications with 512 processes | `experiments/c3_apps.py` | `data/c3_apps*.csv` |
+| Choosing a configuration | `experiments/c3_sweep.py` | `data/c3_sweep*.csv` |
+| 1024 processes | `experiments/c3_apps.py` (`BATCH=p1024-`) | `data/c3_apps_p1024*.csv` |
+| Fixed allocation (16 and 8 nodes) | `experiments/c3_curve.py` | `data/c3_curve16*.csv`, `c3_curve8.csv` |
+| Comparison with simple policies | `experiments/c3_policies.py` | `data/c3_policies.csv` |
 
 ## Known issues
 
@@ -183,14 +183,16 @@ regenerated with the jobs in `c3/jobs/`.
   check `SimResult.ok` before using a time.
 - Traces of codes that poll with `MPI_Test` (Quicksilver) need `waitany=1` in the replay
   factors, and with 16 or more processes per node a high
-  `--cfg=smpi/send-is-detached-thresh` (see `c3/factores/occ-quicksilver.json` and the
+  `--cfg=smpi/send-is-detached-thresh` (see `c3/factors/occ-quicksilver.json` and the
   header of `tools/dtwin_replay.cpp`).
-- Some file and column names are in Spanish (the project started as a Spanish thesis
-  work): *fase* = phase, *curva* = curve, *barrido* = sweep, *factores* = factors,
-  *medido* = measured, *simulado* = simulated, *colocación* = placement,
-  *procesos por nodo* = processes per node, *traza* = trace.
+- Some CSV column names are in Spanish (the project started as a Spanish thesis work);
+  `data/README.md` has a glossary. The result directories written by the jobs keep their
+  original prefixes: `fase4-*` are the synthetic applications (`synthetic_ppn.sbatch`)
+  and `fase5-*` the application runs (`apps.sbatch`, `curve.sh`); each holds a
+  `tiempos.csv` (run times).
 
 ## Citation and license
 
 The paper describing the method is under review; the reference will be added here.
-License: see `LICENSE`.
+Copyright 2026 Elias Del Pozo Puñal. Licensed under the Apache License, Version 2.0
+(see `LICENSE` and `NOTICE`).

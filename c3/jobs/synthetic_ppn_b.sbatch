@@ -1,8 +1,8 @@
 #!/bin/bash
 # =============================================================================
-# fase4b_ppn.sbatch – Phase 4b: separate compute and collective effects
+# synthetic_ppn_b.sbatch – Phase 4b: separate compute and collective effects
 # =============================================================================
-# Same apps and placement as fase4_ppn.sbatch (256 ranks, r ranks per node on the
+# Same apps and placement as synthetic_ppn.sbatch (256 ranks, r ranks per node on the
 # first 256/r nodes, r/2 per socket):
 #   1. traces (PMPI tracer) at r = 64, 32, 16 (r = 128 and 8 were captured in phase 4):
 #      replaying each r with its own trace isolates the network/collective model
@@ -10,10 +10,10 @@
 #   2. fft_transpose and allreduce_train with HPC-X hierarchical collectives disabled
 #      (HCOLL and UCC), i.e. Open MPI's "tuned" component, the one SMPI mimics with
 #      smpi/coll-selector:ompi. Two repetitions per configuration.
-#   sbatch --nodelist=srv[01-32] c3/jobs/fase4b_ppn.sbatch
+#   sbatch --nodelist=srv[01-32] c3/jobs/synthetic_ppn_b.sbatch
 # Results in c3/results/fase4b-<jobid>/.
 # =============================================================================
-#SBATCH --job-name=dtwin-fase4b
+#SBATCH --job-name=dtwin-synth-b
 #SBATCH --partition=cpu
 #SBATCH --nodes=32
 #SBATCH --exclusive

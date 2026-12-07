@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
 # =============================================================================
-# c3_consumo.sh – Ledger of compute hours and cost on the C3
+# c3_usage.sh – Ledger of compute hours and cost on the C3
 # =============================================================================
 # Reads every job of the user since the project started (sacct) and writes:
-#   $C3_LEDGER_DIR/consumo.csv   one row per job (raw data; default logs/c3)
-#   $C3_LEDGER_DIR/consumo.md    readable table + totals + official my_account output
+#   $C3_LEDGER_DIR/usage.csv   one row per job (raw data; default logs/c3)
+#   $C3_LEDGER_DIR/usage.md    readable table + totals + official my_account output
 # Cost = billing-hours x rate. On the C3, billing = allocated cores (with
 # --exclusive, the 128 cores of the node), and the rate of the account type
 # UC3M_A0 is 0.005 EUR per core-hour (https://www.c3.uc3m.es/cai/, 2026-11-30); set
 # RATE for another centre. my_account is specific to this centre (ignored if missing).
 # Running jobs are included with the time elapsed so far.
-#   ./scripts/c3_consumo.sh
+#   ./scripts/c3_usage.sh
 # =============================================================================
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -47,7 +47,7 @@ for ln in raw.strip().splitlines():
                      core_hours=round(core_h, 4), node_hours=round(node_h, 4),
                      billed_hours=round(bill_h, 4), cost_eur=round(bill_h * rate, 4),
                      node_list=nodes))
-with open(f"{out}/consumo.csv", "w", newline="") as fh:
+with open(f"{out}/usage.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()) if rows else ["job"])
     w.writeheader()
     w.writerows(rows)
@@ -73,7 +73,7 @@ for r in rows:
 md += ["", "## Official accounting (`my_account`)", "",
        "Slurm updates these reports every hour, so they may lag behind the table above.",
        "", "```", official.strip(), "```", ""]
-open(f"{out}/consumo.md", "w").write("\n".join(md))
+open(f"{out}/usage.md", "w").write("\n".join(md))
 print(f"{len(rows)} jobs | {tot['core_hours']:.2f} core-h | {tot['node_hours']:.3f} node-h | "
       f"{tot['billed_hours']:.2f} billed h | {tot['cost_eur']:.2f} EUR")
 EOF

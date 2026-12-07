@@ -2,18 +2,18 @@
 
 Fixed total problem (that of the 512-process runs; Quicksilver 64^3 with 10.49 M particles)
 on NNODES nodes (default 16) with 1, 2, 4, 8, 16, 32 and 64 processes per node (16 ... 1024
-processes). Measurements: c3/jobs/curva16.sh run (fase5-c16-n<np>-<job>; run8: fase5-c8-...);
+processes). Measurements: c3/jobs/curve.sh run (fase5-c16-n<np>-<job>; run8: fase5-c8-...);
 PENNANT and AMG at 512 and 1024 processes come from phase 5 (r32, 16 nodes) and from the
 1024-process pilot (p1024-r64, 16 nodes), same total problem.
-Traces: c3/jobs/curva16.sh trace (fase5-c16t-n<np>-<job>), captured on the fewest nodes:
+Traces: c3/jobs/curve.sh trace (fase5-c16t-n<np>-<job>), captured on the fewest nodes:
 np <= 128 on one node (np processes per node), otherwise at 128 per node.
 Twin: the trace is replayed on the nodes of the real run with np/NNODES processes per node
 and the occupancy compute profile f(n) of the application (512-process traces at 128/32/16
-per node, c3_fase5.py), relative to the occupancy of the capture: f(n)/f(n_capture). Below
+per node, c3_apps.py), relative to the occupancy of the capture: f(n)/f(n_capture). Below
 16 per node the profile was not measured: it is constant unless FIT1/SHAPE are given (see
 below).
-On the C3:  SCRIPT=c3_curva16.py sbatch ... c3/jobs/simular_parcial.sbatch
-Output: data/c3_curva16_sim<OUT_TAG>.csv.
+On the C3:  SCRIPT=c3_curve.py sbatch ... c3/jobs/simulate.sbatch
+Output: data/c3_curve16_sim<OUT_TAG>.csv.
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from c3_fase5 import (C3_FACTORS, C3_REDUCE_FACTOR, C3_SMPI_CFG, DATOS, EXTRA_CFG, MED,  # noqa: E402
+from c3_apps import (C3_FACTORS, C3_REDUCE_FACTOR, C3_SMPI_CFG, DATOS, EXTRA_CFG, MED,  # noqa: E402
                       ROOT, SIM_TIMEOUT, TRACES, WORKERS, Trace, extra_factors, node_index,
                       preset, scale_reductions, simulate)
 
@@ -35,13 +35,13 @@ NPS = [int(x) for x in os.environ.get("NPS", "16 32 64 128 256 512 1024").replac
 OUT_TAG = os.environ.get("OUT_TAG", "")
 PLAT = os.environ.get("PLAT", "c3-uc3m")
 # NNODES: allocation size (default 16). With NNODES != 16 the runs are fase5-c<NNODES>-n<np>
-# (c3/jobs/curva16.sh run8). PREDICT=1: sizes without a run are predicted on PRED_NODES
+# (c3/jobs/curve.sh run8). PREDICT=1: sizes without a run are predicted on PRED_NODES
 # (consecutive nodes; placement changes the prediction by < 0.1 %) and written with
 # medido_s = nan, so that the twin's choice is fixed before the measurement.
 NNODES = int(os.environ.get("NNODES", "16"))
 PREDICT = os.environ.get("PREDICT", "0") == "1"
 PRED_NODES = os.environ.get("PRED_NODES", "srv01 srv02 srv03 srv04 srv05 srv06 srv07 srv08").split()
-# f(n) relative to 128 per node, from the 512-rank traces (c3_fase5.py logs; Quicksilver from
+# f(n) relative to 128 per node, from the 512-rank traces (c3_apps.py logs; Quicksilver from
 # the 102.4 M-particle traces h-r128t/r32t/r16t, job 65104)
 PROFILES = {
     "pennant": {128: 1.00, 32: 1.01, 16: 0.55},
@@ -108,7 +108,7 @@ def trace(app: str, np_: int) -> Trace | None:
 # processes): the n16 trace (captured at 16 per node) is replayed with two factors at 1 per
 # node, g = 1 and g = 0.5, and the run time, linear in g, is solved for the measured one;
 # f(1) = g * f(16). 2, 4 and 8 per node (interpolated in log2 between 1 and 16) are then
-# predictions. Fitted values: data/c3_curva16_f1<OUT_TAG>.csv.
+# predictions. Fitted values: data/c3_curve16_f1<OUT_TAG>.csv.
 FIT1 = os.environ.get("FIT1", "0") == "1"
 # SHAPE=sat (with FIT1): below 16 per node the profile follows memory-bandwidth saturation,
 # f(n) = max(f(1), f(16) * n / 16): the compute time per process does not change while the
@@ -143,7 +143,7 @@ def fit_f1(app: str, plat) -> float | None:
 
 
 def main():
-    plat = ROOT / "platforms" / f"fase5-{PLAT}.xml"
+    plat = ROOT / "platforms" / f"apps-{PLAT}.xml"
     preset(PLAT).write(plat)
     if FIT1:
         fits = {}
@@ -158,11 +158,11 @@ def main():
                         if 1 < nsat < 16:
                             pts[round(nsat, 3)] = f1
                         prof.update(pts)
-                        print(f"{app}: n_sat = {nsat:.2f}, perfil " +
+                        print(f"{app}: n_sat = {nsat:.2f}, profile " +
                               " ".join(f"{n}:{v:.3f}" for n, v in sorted(prof.items())), flush=True)
                     PROFILES[app] = prof
                     fits[app] = f1
-        with open(DATOS / f"c3_curva16_f1{OUT_TAG}.csv", "w", newline="") as f:
+        with open(DATOS / f"c3_curve16_f1{OUT_TAG}.csv", "w", newline="") as f:
             csv.writer(f).writerows([["app", "f1"], *[[a, f"{v:.4f}"] for a, v in fits.items()]])
     jobs, keys = [], []
     for app in APPS:
@@ -201,7 +201,7 @@ def main():
                   + ((x.log.strip().splitlines() or [""])[-1][:100])) + f", wall {x.wall:.0f} s", flush=True)
             rows.append([app, np_, rpn, cap, t, s, x.wall])
     rows.sort()
-    with open(DATOS / f"c3_curva16_sim{OUT_TAG}.csv", "w", newline="") as f:
+    with open(DATOS / f"c3_curve16_sim{OUT_TAG}.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["app", "procesos", "procesos_por_nodo", "captura_por_nodo", "medido_s", "simulado_s",
                     "tiempo_simulacion_s"])

@@ -1,6 +1,6 @@
 #!/bin/bash
 # =============================================================================
-# fase4_ppn.sbatch – Phase 4: real runs with different processes per node
+# synthetic_ppn.sbatch – Phase 4: real runs with different processes per node
 # =============================================================================
 # 256 ranks of three synthetic apps (stencil2d: neighbours, fft_transpose: alltoall,
 # allreduce_train: collective) with r = 128, 64, 32, 16, 8 ranks per node, i.e. on the
@@ -9,10 +9,10 @@
 # distribution over sockets). Two repetitions per configuration.
 # Then the traced binaries (PMPI tracer) at r = 128 and r = 8, to replay them in the
 # calibrated model and compare the predicted speed-ups with the measured ones.
-#   sbatch --nodelist=srv[01-32] c3/jobs/fase4_ppn.sbatch
+#   sbatch --nodelist=srv[01-32] c3/jobs/synthetic_ppn.sbatch
 # Results in c3/results/fase4-<jobid>/ (tiempos.csv + traces).
 # =============================================================================
-#SBATCH --job-name=dtwin-fase4
+#SBATCH --job-name=dtwin-synth
 #SBATCH --partition=cpu
 #SBATCH --nodes=32
 #SBATCH --exclusive

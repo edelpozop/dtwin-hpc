@@ -35,7 +35,7 @@
  * DTWIN_A2A_BRUCK=<bytes>: x_alltoall with blocks of at most that size uses Bruck's
  * algorithm (log2(n) rounds) instead of the pairwise exchange (n-1 rounds). On the C3
  * it matches the production alltoall better for small blocks (data/
- * c3_colectivas.csv) and it needs far fewer messages (QE: 115-byte blocks among 256
+ * c3_collectives.csv) and it needs far fewer messages (QE: 115-byte blocks among 256
  * ranks, 8 instead of 255 messages per rank and call). 0 or unset: always pairwise.
  * DTWIN_PROGRESS=<seconds>: rank 0 prints the simulated and the wall-clock time every
  * that many simulated seconds (to see how fast a long replay advances).
@@ -858,6 +858,8 @@ void install_progress(int rank)
 }
 } // namespace
 
+// main() follows SimGrid's src/smpi/smpi_replay_main.cpp (Copyright (c) 2018-2025 The
+// SimGrid Team, GNU LGPL 2.1), with the dtwin actions installed around smpi_replay_init.
 int main(int argc, char* argv[])
 {
   if (simgrid::s4u::Actor::self() == nullptr) {

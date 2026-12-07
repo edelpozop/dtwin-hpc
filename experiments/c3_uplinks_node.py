@@ -11,9 +11,9 @@
   2. Memory inside the node: k pairs of processes on one node (osu_mbw_mr, 1 MB), without
      and with one shared link per node (node_mem_bw) for the internal traffic.
 
-Outputs: data/c3_fase2b_*.csv, results/tables/c3_fase2b_*.tex,
-results/figures/c3_fase2b.pdf.
-Usage: .venv/bin/python experiments/c3_fase2b.py
+Outputs: data/c3_uplinks.csv`, `c3_node_memory.csv, results/tables/c3_uplinks.tex`, `c3_node_memory.tex,
+results/figures/c3_uplinks_node.pdf.
+Usage: .venv/bin/python experiments/c3_uplinks_node.py
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).parent))
 
-from c3_calibracion import TR, run, write_trace  # noqa: E402
+from c3_calibration import TR, run, write_trace  # noqa: E402
 from dtwin.platforms import C3_CABLES, C3_FACTORS, C3_NODE_MEM_BW, preset  # noqa: E402
 from dtwin.workloads import BYTE  # noqa: E402
 
@@ -104,7 +104,7 @@ def main():
                      max(rnd)])
         print(f"cross k={k:2d} measured {mc[k]:6.1f}  aggregated {rows[-1][2]:6.1f}  D-mod-K {rows[-1][3]:6.1f}  "
               f"random {rows[-1][4]:6.1f}-{rows[-1][6]:6.1f} (median {rows[-1][5]:6.1f})")
-    with open(DATOS / "c3_fase2b_subidas.csv", "w", newline="") as f:
+    with open(DATOS / "c3_uplinks.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["pares", "medido", "agregado", "dmodk", "aleatorio_min", "aleatorio_mediana", "aleatorio_max"])
         w.writerows(rows)
@@ -124,7 +124,7 @@ def main():
     for k in INTRA_K:
         irows.append([k, mi[k], isim[("without shared memory", k)], isim[("with shared memory", k)]])
         print(f"intra k={k:2d} measured {mi[k]:6.1f}  without {irows[-1][2]:6.1f}  with {irows[-1][3]:6.1f} GB/s")
-    with open(DATOS / "c3_fase2b_nodo.csv", "w", newline="") as f:
+    with open(DATOS / "c3_node_memory.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["pares", "medido", "sin_memoria", "con_memoria"])
         w.writerows(irows)
@@ -144,13 +144,13 @@ def tables(rows, irows):
         t.append(f"{k} & {m:.1f} & {ag:.1f} ({pct(ag, m)}) & {dm:.1f} ({pct(dm, m)}) & {lo:.1f}--{hi:.1f} & "
                  f"{med:.1f} ({pct(med, m)}) \\\\")
     t += [r"\bottomrule", r"\end{tabular}"]
-    (TABLAS / "c3_fase2b_subidas.tex").write_text("\n".join(t).replace("+-", "-") + "\n")
+    (TABLAS / "c3_uplinks.tex").write_text("\n".join(t).replace("+-", "-") + "\n")
     t = [r"\begin{tabular}{rrrr}", r"\toprule",
          r"Pares & Medido & Sin memoria compartida & Con memoria compartida \\", r"\midrule"]
     for k, m, a, b in irows:
         t.append(f"{k} & {m:.0f} & {a:.0f} ({pct(a, m)}) & {b:.0f} ({pct(b, m)}) \\\\")
     t += [r"\bottomrule", r"\end{tabular}"]
-    (TABLAS / "c3_fase2b_nodo.tex").write_text("\n".join(t) + "\n")
+    (TABLAS / "c3_node_memory.tex").write_text("\n".join(t) + "\n")
 
 
 def figure(rows, irows):
@@ -181,7 +181,7 @@ def figure(rows, irows):
     b.grid(alpha=.3)
     b.legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(FIGS / "c3_fase2b.pdf")
+    fig.savefig(FIGS / "c3_uplinks_node.pdf")
 
 
 if __name__ == "__main__":

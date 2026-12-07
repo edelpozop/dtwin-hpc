@@ -4,9 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dtwin"
-version = "0.1.0"
+version = "1.1.0"
 description = "Digital twin of an HPC cluster built on SimGrid/SMPI from user-level information"
 requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Elias Del Pozo Puñal"}]
 dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]

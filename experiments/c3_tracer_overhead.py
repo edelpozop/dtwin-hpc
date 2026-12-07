@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""c3_sobrecoste.py – Overhead of the PMPI tracer on the real applications
+"""c3_tracer_overhead.py – Overhead of the PMPI tracer on the real applications
 
 In every phase-5 result directory with a traced run (<app>-traza.out) and untraced
 repetitions of the same job (<app>-<n>.out, same nodes and placement), it compares the
@@ -7,8 +7,8 @@ application's own timer, which both runs print (the traced run is not wrapped by
 libmpi_timer):
   GROMACS "Time:" wall seconds; PENNANT "hydro cycle run time"; AMG the sum of its
   "wall clock time" phases; Quicksilver the "main" timer (avg, us); QE "PWSCF ... WALL".
-overhead = traced / mean(untraced) - 1. Writes data/c3_sobrecoste_trazador.csv.
-  python3 experiments/c3_sobrecoste.py measurements/fase5-*
+overhead = traced / mean(untraced) - 1. Writes data/c3_tracer_overhead.csv.
+  python3 experiments/c3_tracer_overhead.py measurements/fase5-*
 """
 import csv
 import re
@@ -58,7 +58,7 @@ def main():
     for r in rows:
         print(f"{r['dir']:26s} {r['app']:12s} without {r['sin_traza_s']:8.2f} s ({r['n_rep']})  "
               f"with {r['con_traza_s']:8.2f} s  {r['sobrecoste_pct']:+6.1f} %")
-    out = ROOT / "data/c3_sobrecoste_trazador.csv"
+    out = ROOT / "data/c3_tracer_overhead.csv"
     with out.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()

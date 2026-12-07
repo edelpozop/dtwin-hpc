@@ -266,7 +266,7 @@ def scale_reductions(trace: "Trace", factor: float, out_dir: str | Path | None =
     SMPI charges a reduction as comp_size flops at core speed (the tracer writes one flop
     per element), but on a real node it is limited by memory bandwidth and the MPI
     library adds copies the simulation does not see. On the C3 the measured allreduce of
-    large messages is matched with a factor of ~45 (experiments/c3_colectivas.py,
+    large messages is matched with a factor of ~45 (experiments/c3_collectives.py,
     dtwin.platforms.C3_REDUCE_FACTOR). The copy is written once next to the trace
     (<trace dir>-red<factor>) and reused."""
     src = Path(trace.index).parent

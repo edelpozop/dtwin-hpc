@@ -9,3 +9,7 @@ scenario,app,best,best_s,fill,fill_loss_pct,spread,spread_loss_pct,twin,twin_los
 16 nodes,pennant,1024 ranks,17.843307,1024 ranks,0.0,256 ranks,160.49091684629983,1024 ranks,0.0
 16 nodes,quicksilver,1024 ranks,26.865269,1024 ranks,0.0,256 ranks,132.0835313430139,1024 ranks,0.0
 16 nodes,amg,1024 ranks,6.620844,1024 ranks,0.0,256 ranks,86.01154173093339,1024 ranks,0.0
+8 nodes,gromacs,128 ranks,69.313101,1024 ranks,115.73769437901787,128 ranks,0.0,128 ranks,0.0
+8 nodes,pennant,1024 ranks,19.337435,1024 ranks,0.0,128 ranks,371.3494938703091,1024 ranks,0.0
+8 nodes,quicksilver,1024 ranks,24.563919,1024 ranks,0.0,128 ranks,426.8001575807183,1024 ranks,0.0
+8 nodes,amg,1024 ranks,10.051858,1024 ranks,0.0,128 ranks,141.32486750210757,1024 ranks,0.0

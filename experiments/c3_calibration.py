@@ -27,13 +27,13 @@
   4. Repeats in simulation the congestion test (k pairs crossing leaves at once) with the
      real network (uplinks from ibnetdiscover) and with the non-blocking variant.
 
-Outputs: data/c3_calibracion_*.csv, data/c3_factores.txt,
-results/tables/c3_calibracion.tex, results/tables/c3_factores.tex,
-results/figures/c3_calibracion.pdf. The fitted factors must match
+Outputs: data/c3_calibration_*.csv, data/c3_factors.txt,
+results/tables/c3_calibration.tex, results/tables/c3_factors.tex,
+results/figures/c3_calibration.pdf. The fitted factors must match
 dtwin.platforms.C3_FACTORS (the script warns otherwise).
 
 Usage (from the repository root, with build-tools/dtwin_replay built):
-  .venv/bin/python experiments/c3_calibracion.py
+  .venv/bin/python experiments/c3_calibration.py
 """
 from __future__ import annotations
 
@@ -259,10 +259,10 @@ def main():
                "bw_local": f"0:{lbf:.4g}", "ois": ois_string(no), "ois_local": ois_string(lo)}
     for k, v in factors.items():
         print(f"{k:>9}: {v}")
-    (DATOS / "c3_factores.txt").write_text("".join(f"{k}: {v}\n" for k, v in factors.items()))
+    (DATOS / "c3_factors.txt").write_text("".join(f"{k}: {v}\n" for k, v in factors.items()))
     if factors != C3_FACTORS:
         print("WARNING: dtwin.platforms.C3_FACTORS does not match this fit; copy it from "
-              "data/c3_factores.txt")
+              "data/c3_factors.txt")
     models = {"SMPI default": ((), None), "no factors": (NO_FACTORS, None), "fitted": ((), factors)}
 
     # --- 3. validation: osu_latency and osu_bw -----------------------------------------------
@@ -280,7 +280,7 @@ def main():
     res = run(jobs)
     rows = [[pk, mn, kind, s, meas[(pk, kind)][s], r.makespan / per_unit[kind] * 1e6]
             for (pk, mn, kind, s), r in zip(keys, res)]
-    with open(DATOS / "c3_calibracion_pingpong.csv", "w", newline="") as f:
+    with open(DATOS / "c3_calibration_pingpong.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["posicion", "modelo", "prueba", "bytes", "medido_us", "simulado_us"])
         w.writerows(rows)
@@ -314,7 +314,7 @@ def main():
         crow.append([pname, k, cong_meas.get(k, np.nan), agg])
         print(f"congestion {pname:>13} k={k:2d}: simulated {agg:6.1f} GB/s  "
               f"measured {cong_meas.get(k, float('nan')):6.1f}")
-    with open(DATOS / "c3_calibracion_congestion.csv", "w", newline="") as f:
+    with open(DATOS / "c3_calibration_congestion.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["plataforma", "pares", "medido_GBps", "simulado_GBps"])
         w.writerows(crow)
@@ -332,7 +332,7 @@ def tables(err, models, nl, nbf, no, ll, lbf, lo):
         t.append(f"{label} & {role} & " + " & ".join(
             f"{err[(pk, m, kind)][0]:.0f} \\%" for kind in KINDS for m in models) + r" \\")
     t += [r"\bottomrule", r"\end{tabular}"]
-    (TABLAS / "c3_calibracion.tex").write_text("\n".join(t) + "\n")
+    (TABLAS / "c3_calibration.tex").write_text("\n".join(t) + "\n")
     f = [r"\begin{tabular}{lrrrr}", r"\toprule",
          r" & \multicolumn{2}{c}{Between nodes} & \multicolumn{2}{c}{Inside the node} \\",
          r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}",
@@ -347,7 +347,7 @@ def tables(err, models, nl, nbf, no, ll, lbf, lo):
     f += [r"\midrule", f"Bandwidth factor & \\multicolumn{{2}}{{c}}{{{nbf:.3f}}} & "
           f"\\multicolumn{{2}}{{c}}{{{lbf:.3f}}} \\\\"]
     f += [r"\bottomrule", r"\end{tabular}"]
-    (TABLAS / "c3_factores.tex").write_text("\n".join(f) + "\n")
+    (TABLAS / "c3_factors.tex").write_text("\n".join(f) + "\n")
 
 
 def figure(rows, crow):
@@ -394,7 +394,7 @@ def figure(rows, crow):
     ax.grid(alpha=.3)
     ax.legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(FIGS / "c3_calibracion.pdf")
+    fig.savefig(FIGS / "c3_calibration.pdf")
 
 
 if __name__ == "__main__":

@@ -1,9 +1,9 @@
 #!/bin/bash
 # =============================================================================
-# amg_concurrencia.sbatch – AMG replay with several max-min concurrency limits
+# amg_concurrency.sbatch – AMG replay with several max-min concurrency limits
 # =============================================================================
 # Not exclusive: 4 replays in parallel need 4 cores (billed per core).
-#   sbatch --export=ALL,TRACE=$DTWIN_DATA/fase5-d-r128-64574/trace-amg c3/jobs/amg_concurrencia.sbatch
+#   sbatch --export=ALL,TRACE=$DTWIN_DATA/fase5-d-r128-64574/trace-amg c3/jobs/amg_concurrency.sbatch
 # =============================================================================
 #SBATCH --job-name=dtwin-amg-conc
 #SBATCH --partition=batch
@@ -18,5 +18,5 @@ set -eo pipefail
 cd "${DTWIN_ROOT:-$HOME/simgrid_smpi}"
 source c3/env.sh
 export TIMEOUT=${TIMEOUT:-3300}
-time .venv/bin/python -u experiments/c3_amg_concurrencia.py
+time .venv/bin/python -u experiments/c3_amg_concurrency.py
 echo "== end $(date)"

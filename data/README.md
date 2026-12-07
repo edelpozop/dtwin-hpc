@@ -31,14 +31,14 @@ Files:
 
 | File | Content |
 |---|---|
-| `c3_calibracion_pingpong.csv`, `c3_calibracion_congestion.csv`, `c3_factores.txt` | network calibration: OSU latency/bandwidth and congestion between leaves, measured and simulated; fitted factors |
-| `c3_fase2b_subidas.csv`, `c3_fase2b_nodo.csv` | uplinks between leaves and shared memory inside a node |
-| `c3_colectivas.csv` | collectives measured with the production MPI and simulated with each SMPI algorithm |
-| `c3_fase4.csv`, `c3_fase4_traza_propia.csv`, `c3_perfil_ocupacion.csv` | synthetic applications with 256 processes at 128 to 8 processes per node |
+| `c3_calibration_pingpong.csv`, `c3_calibration_congestion.csv`, `c3_factors.txt` | network calibration: OSU latency/bandwidth and congestion between leaves, measured and simulated; fitted factors |
+| `c3_uplinks.csv`, `c3_node_memory.csv` | uplinks between leaves and shared memory inside a node |
+| `c3_collectives.csv` | collectives measured with the production MPI and simulated with each SMPI algorithm |
+| `c3_synthetic.csv`, `c3_synthetic_own_trace.csv`, `c3_occupancy_profile.csv` | synthetic applications with 256 processes at 128 to 8 processes per node |
 | `c3_sched.csv` | preemptions of the processes on full and partly used nodes |
-| `c3_sobrecoste_trazador.csv` | overhead of the tracer |
-| `c3_fase5*.csv` | the five applications with 512 processes in five placements (versions of the model: `_v2`, `_v3`, `_occ`, `_modelo2`; Quantum ESPRESSO: `_qe*`; Quicksilver with 102.4 M particles: `_qs102*`; AMG: `_amg`; 1024 processes: `_p1024*`) |
-| `c3_barrido*.csv` | placement sweep with the twin (512 processes, 4 to 32 nodes, compact and spread) |
-| `c3_curva16.csv`, `c3_curva8.csv` | measured: fixed allocation of 16 and 8 nodes, 16 to 1024 processes |
-| `c3_curva16_sim*.csv`, `c3_curva16_f1*.csv` | twin for the fixed allocations and fitted f(1) of the occupancy profile (`_fit1`: linear in log2 below 16 per node; `_fit1sat`, `_qssat`: memory-bandwidth saturation; `_n8pred*`: 8 nodes, predicted before the runs) |
-| `c3_politicas.csv` | time lost by each policy (Slurm default, fixed spreading, twin) with respect to the best measured configuration |
+| `c3_tracer_overhead.csv` | overhead of the tracer |
+| `c3_apps*.csv` | the five applications with 512 processes in five placements (versions of the model: `_v2`, `_v3`, `_occ`, `_model2`; Quantum ESPRESSO: `_qe*`; Quicksilver with 102.4 M particles: `_qs102*`; AMG: `_amg`; 1024 processes: `_p1024*`) |
+| `c3_sweep*.csv` | placement sweep with the twin (512 processes, 4 to 32 nodes, compact and spread) |
+| `c3_curve16.csv`, `c3_curve8.csv` | measured: fixed allocation of 16 and 8 nodes, 16 to 1024 processes |
+| `c3_curve16_sim*.csv`, `c3_curve16_f1*.csv` | twin for the fixed allocations and fitted f(1) of the occupancy profile (`_fit1`: linear in log2 below 16 per node; `_fit1sat`, `_qssat`: memory-bandwidth saturation; `_n8pred*`: 8 nodes, predicted before the runs) |
+| `c3_policies.csv` | time lost by each policy (Slurm default, fixed spreading, twin) with respect to the best measured configuration |

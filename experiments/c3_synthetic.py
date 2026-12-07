@@ -1,6 +1,6 @@
 """Phase 4 on C3: processes per node, real run against simulation.
 
-Data: c3/jobs/fase4_ppn.sbatch (64106) and c3/jobs/fase4b_ppn.sbatch (64126). 256 ranks
+Data: c3/jobs/synthetic_ppn.sbatch (64106) and c3/jobs/synthetic_ppn_b.sbatch (64126). 256 ranks
 of stencil2d (neighbours), fft_transpose (alltoall) and allreduce_train (allreduce) with
 128, 64, 32, 16 and 8 processes per node on consecutive nodes (srv01.. = node-0..),
 measured with the default collectives of HPC-X (UCC) and with Open MPI's (tuned), and
@@ -14,9 +14,9 @@ Simulation (c3-uc3m model, C3_FACTORS):
   with SMPI's default collectives and with the C3 configuration (algorithms chosen with
   osu_*, C3_SMPI_CFG, and cost of reductions x C3_REDUCE_FACTOR).
 
-Outputs: data/c3_fase4.csv, results/tables/c3_fase4.tex,
-results/figures/c3_fase4.pdf.
-Usage: .venv/bin/python experiments/c3_fase4.py
+Outputs: data/c3_synthetic.csv, results/tables/c3_synthetic.tex,
+results/figures/c3_synthetic.pdf.
+Usage: .venv/bin/python experiments/c3_synthetic.py
 """
 from __future__ import annotations
 
@@ -66,7 +66,7 @@ def main():
     for d in (DATOS, TABLAS, FIGS):
         d.mkdir(parents=True, exist_ok=True)
     ucc, tuned = times(F4 / "tiempos.csv"), times(F4B / "tiempos_tuned.csv")
-    plat = ROOT / "platforms" / "fase4-c3-uc3m.xml"
+    plat = ROOT / "platforms" / "synthetic-c3-uc3m.xml"
     preset("c3-uc3m").write(plat)
     jobs = []
     for app in APPS:
@@ -82,7 +82,7 @@ def main():
         res = list(ex.map(lambda j: simulate(j[4], plat, [f"node-{i // j[1]}" for i in range(NP)],
                                              extra_cfg=SEL[j[3]][0], factors=C3_FACTORS), jobs))
     S = {(a, r, src, sel): x.makespan for (a, r, src, sel, _), x in zip(jobs, res)}
-    with open(DATOS / "c3_fase4.csv", "w", newline="") as f:
+    with open(DATOS / "c3_synthetic.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["app", "procesos_por_nodo", "medido_ucc_s", "medido_tuned_s", "traza", "selector", "simulado_s"])
         for (a, r, src, sel), t in S.items():
@@ -116,7 +116,7 @@ def table(ucc, tuned, S):
         t.append(r"\midrule")
     t[-1] = r"\bottomrule"
     t.append(r"\end{tabular}")
-    (TABLAS / "c3_fase4.tex").write_text("\n".join(t) + "\n")
+    (TABLAS / "c3_synthetic.tex").write_text("\n".join(t) + "\n")
 
 
 def figure(ucc, tuned, S):
@@ -140,7 +140,7 @@ def figure(ucc, tuned, S):
         ax.grid(alpha=.3)
     axes[0].legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(FIGS / "c3_fase4.pdf")
+    fig.savefig(FIGS / "c3_synthetic.pdf")
 
 
 if __name__ == "__main__":

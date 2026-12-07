@@ -6,7 +6,7 @@ and the wall-clock time every DTWIN_PROGRESS simulated seconds (dtwin_replay), s
 of a few minutes tells how long the whole replay would take and whether an option (for
 example maxmin/concurrency-limit) makes it faster.
 
-  python experiments/c3_avance_replay.py <trace dir> <ranks per node> <log> [--cfg=...]
+  python experiments/c3_replay_progress.py <trace dir> <ranks per node> <log> [--cfg=...]
 Environment: PROGRESS (simulated seconds between lines, default 1), LIMIT (wall-clock
 seconds before killing the replay, default 600).
 """

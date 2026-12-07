@@ -1,6 +1,6 @@
 """Phase 5 on C3: real applications at scale, real run against the digital twin.
 
-Data from c3/jobs/fase5.sbatch: GROMACS (benchRIB), QE (AUSURF112), AMG, Quicksilver and
+Data from c3/jobs/apps.sbatch: GROMACS (benchRIB), QE (AUSURF112), AMG, Quicksilver and
 PENNANT with 512 processes in five placements (labels):
   r128   128 processes per node, 4 consecutive nodes                (traced)
   r64     64 per node, 8 consecutive nodes                          (validation)
@@ -24,9 +24,9 @@ them; the traces, from the one that has them.
 Inputs: <MEAS_ROOT>/fase5-<label>-<job>/ (tiempos.csv, nodes.txt) and the traces in
 <TRACE_ROOT>/fase5-<label>-<job>/trace-<app>/. By default MEAS_ROOT = measurements and
 TRACE_ROOT = MEAS_ROOT; on the C3 it runs as
-  MEAS_ROOT=c3/results TRACE_ROOT=$DTWIN_DATA .venv/bin/python experiments/c3_fase5.py
+  MEAS_ROOT=c3/results TRACE_ROOT=$DTWIN_DATA .venv/bin/python experiments/c3_apps.py
 (GROMACS traces take ~5 GB: they are simulated there, on a compute node).
-Outputs: data/c3_fase5<OUT_TAG>.csv, results/tables/c3_fase5.tex.
+Outputs: data/c3_apps<OUT_TAG>.csv, results/tables/c3_apps.tex.
 """
 from __future__ import annotations
 
@@ -85,7 +85,7 @@ EXTRA_CFG = tuple(os.environ.get("EXTRA_CFG", "").replace("|", " ").split())   #
 # extra dtwin_replay factors for every simulation, as JSON (keys of dtwin.simulate.FACTOR_ENV),
 # e.g. '{"noise": "0:0:0;100:6.55:0.000204"}', or the path of a file with that JSON (sbatch
 # --export splits values at commas); "{app}" in the path is replaced by each application
-# (c3/factores/occ-{app}.json from experiments/c3_occfactors.py)
+# (c3/factors/occ-{app}.json from experiments/c3_occfactors.py)
 _ef = os.environ.get("EXTRA_FACTORS", "").strip()
 
 
@@ -175,7 +175,7 @@ def main():
     meas, cfg = measured()
     plats = {}
     for name in PLATS:
-        p = ROOT / "platforms" / f"fase5-{name}.xml"
+        p = ROOT / "platforms" / f"apps-{name}.xml"
         preset(name).write(p)
         plats[name] = p
     profiles, jobs, keys = {}, [], []
@@ -224,7 +224,7 @@ def main():
             print("FAILED", k, (x.log.strip().splitlines() or [""])[-1][:100])
     rows = [[a, l, v, p, meas[(a, l)], t, x.wall] for (a, l, v, p), t, x in
             zip(S.keys(), S.values(), res)]
-    with open(DATOS / f"c3_fase5{OUT_TAG}.csv", "w", newline="") as f:
+    with open(DATOS / f"c3_apps{OUT_TAG}.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["app", "colocacion", "variante", "red", "medido_s", "simulado_s", "tiempo_simulacion_s"])
         w.writerows(rows)
@@ -249,7 +249,7 @@ def report(meas, S, profiles):
         t.append(r"\midrule")
     t[-1] = r"\bottomrule"
     t.append(r"\end{tabular}")
-    (TABLAS / f"c3_fase5{OUT_TAG}.tex").write_text("\n".join(t) + "\n")
+    (TABLAS / f"c3_apps{OUT_TAG}.tex").write_text("\n".join(t) + "\n")
     print()
     for app in APPS:
         if app not in profiles:
