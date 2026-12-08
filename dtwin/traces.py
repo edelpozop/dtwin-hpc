@@ -561,13 +561,38 @@ def _dt(tok: list[str], i: int) -> int:
     return DT_SIZES.get(int(tok[i]), DEFAULT_DT) if i < len(tok) else DEFAULT_DT
 
 
-def comm_profile(trace: Trace) -> CommProfile:
+def _compact_comms(trace: Trace) -> dict[int, list[list[int]]]:
+    """Communicators declared by the x_comm lines of a compact trace (any rank)."""
+    comms: dict[int, list[list[int]]] = {}
+    for f in trace.rank_files:
+        with open(f) as fh:
+            for ln in fh:
+                if " x_comm " not in ln:
+                    continue
+                tok = ln.split()
+                m = [int(x) for x in tok[4:4 + int(tok[3])]]
+                if m not in comms.setdefault(int(tok[2]), []):
+                    comms[int(tok[2])].append(m)
+    return comms
+
+
+WORLD_COLLECTIVES = {"bcast", "reduce", "allreduce", "alltoall", "alltoallv", "gather", "gatherv",
+                     "allgather", "allgatherv", "scatter", "scatterv", "reducescatter"}
+
+
+def comm_profile(trace: Trace, a2a_bruck: int = 0, world_collectives: bool = True) -> CommProfile:
+    """Bytes and messages between every pair of ranks, compute per rank and operation
+    counts. Collectives on MPI_COMM_WORLD are counted as their logical volume (or left
+    out with world_collectives=False: their pattern depends on the algorithm, not on the
+    application); compact collectives (x_<op> lines) are expanded into the point-to-point
+    messages the replay would simulate (same algorithms; a2a_bruck as DTWIN_A2A_BRUCK)."""
     n = trace.nprocs
     B = np.zeros((n, n))
     M = np.zeros((n, n))
     F = np.zeros(n)
     ops: dict[str, int] = {}
     others = np.ones(n, dtype=bool)
+    comms = None                     # communicators of the x_ lines, read when first needed
 
     for f in trace.rank_files:
         with open(f) as fh:
@@ -577,6 +602,17 @@ def comm_profile(trace: Trace) -> CommProfile:
                     continue
                 r, op, a = int(tok[0]), tok[1], tok[2:]
                 ops[op] = ops.get(op, 0) + 1
+                if op.startswith("x_"):
+                    if op != "x_comm":
+                        if comms is None:
+                            comms = _compact_comms(trace)
+                        for ln in _expand_x(tok, comms, n, a2a_bruck):
+                            t = ln.split()
+                            if t[1] == "isend":
+                                dst = int(t[2]); B[r, dst] += int(t[4]) * _dt(t, 5); M[r, dst] += 1
+                    continue
+                if not world_collectives and op in WORLD_COLLECTIVES:
+                    continue
                 others[:] = True
                 others[r] = False
 

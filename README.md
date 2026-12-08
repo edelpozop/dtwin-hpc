@@ -149,7 +149,10 @@ C3_HOST=user@login.cluster.example
    `experiments/c3_sweep.py` sweeps processes per node and node choices and reports the
    fastest and the cheapest configuration; `experiments/c3_curve.py` predicts how many
    processes to start on a fixed allocation; `experiments/c3_policies.py` compares the
-   choice of the twin with the Slurm default and a fixed spreading rule.
+   choice of the twin with the Slurm default and a fixed spreading rule;
+   `experiments/c3_mapping.py` + `c3/jobs/mapping.sbatch` compare the default rank order
+   with the orders of Scotch and TopoMatch on the same cores (needs both tools in
+   `third_party/install/`).
 
 Simulations of 512 or more processes take minutes to an hour each and several GB of
 memory; on the C3 they run as cheap single-node jobs
@@ -175,6 +178,7 @@ regenerated with the jobs in `c3/jobs/`.
 | 1024 processes | `experiments/c3_apps.py` (`BATCH=p1024-`) | `data/c3_apps_p1024*.csv` |
 | Fixed allocation (16 and 8 nodes) | `experiments/c3_curve.py` | `data/c3_curve16*.csv`, `c3_curve8.csv` |
 | Comparison with simple policies | `experiments/c3_policies.py` | `data/c3_policies.csv` |
+| Rank reordering (Scotch, TopoMatch) | `experiments/c3_mapping.py` | `data/c3_comm_*.npz`, `c3_mapping_metrics.csv`, `c3_mapping.csv`, `c3/mappings/` |
 
 ## Known issues
 
@@ -189,7 +193,7 @@ regenerated with the jobs in `c3/jobs/`.
   `data/README.md` has a glossary. The result directories written by the jobs keep their
   original prefixes: `fase4-*` are the synthetic applications (`synthetic_ppn.sbatch`)
   and `fase5-*` the application runs (`apps.sbatch`, `curve.sh`); each holds a
-  `tiempos.csv` (run times).
+  `tiempos.csv` (run times). `mapping.sbatch` writes `fase5-map-*` with a `times.csv`.
 
 ## Citation and license
 

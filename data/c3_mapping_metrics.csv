@@ -1,0 +1,25 @@
+placement,app,mapper,options,inter_node_pct,inter_leaf_pct,cost_rel
+r128,gromacs,identity,,24.96,0.0,1.0
+r128,gromacs,scotch,-b0.05 -cq,35.61,0.0,1.2675
+r128,gromacs,topomatch,,19.02,0.0,0.9322
+r128,pennant,identity,,6.53,0.0,1.0
+r128,pennant,scotch,-b0.05 -cq,4.36,0.0,0.7006
+r128,pennant,topomatch,-d,4.9,0.0,0.7364
+r128,quicksilver,identity,,14.28,0.0,1.0
+r128,quicksilver,scotch,-b0 -cq,12.35,0.0,0.7608
+r128,quicksilver,topomatch,-d,12.2,0.0,0.7748
+r128,amg,identity,,16.38,0.0,1.0
+r128,amg,scotch,-b0.05 -cq,15.14,0.0,0.801
+r128,amg,topomatch,-d,15.04,0.0,0.7928
+r32l2,gromacs,identity,,49.91,15.86,1.0
+r32l2,gromacs,scotch,-b0.05 -cq,42.96,18.16,0.9322
+r32l2,gromacs,topomatch,,47.72,11.82,0.9161
+r32l2,pennant,identity,,32.64,2.18,1.0
+r32l2,pennant,scotch,-b0.05 -cq,13.48,2.18,0.4781
+r32l2,pennant,topomatch,-d,15.79,4.08,0.5348
+r32l2,quicksilver,identity,,38.09,4.76,1.0
+r32l2,quicksilver,scotch,-b0.05 -cq,24.55,5.06,0.7476
+r32l2,quicksilver,topomatch,-d,27.45,6.92,0.8486
+r32l2,amg,identity,,42.08,5.51,1.0
+r32l2,amg,scotch,-b0.05 -cq,26.52,5.51,0.7327
+r32l2,amg,topomatch,-d,31.1,8.1,0.8594

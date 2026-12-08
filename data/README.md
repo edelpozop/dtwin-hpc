@@ -42,3 +42,6 @@ Files:
 | `c3_curve16.csv`, `c3_curve8.csv` | measured: fixed allocation of 16 and 8 nodes, 16 to 1024 processes |
 | `c3_curve16_sim*.csv`, `c3_curve16_f1*.csv` | twin for the fixed allocations and fitted f(1) of the occupancy profile (`_fit1`: linear in log2 below 16 per node; `_fit1sat`, `_qssat`: memory-bandwidth saturation; `_n8pred*`: 8 nodes, predicted before the runs) |
 | `c3_policies.csv` | time lost by each policy (Slurm default, fixed spreading, twin) with respect to the best measured configuration |
+| `c3_comm_<app>.npz` | bytes and messages exchanged by every pair of the 512 ranks (point-to-point and collectives on sub-communicators), from the full-node traces |
+| `c3_mapping_metrics.csv` | default order, Scotch and TopoMatch mappings: share of bytes between nodes and leaves, weighted tree cost relative to the default order |
+| `c3_mapping.csv` | measured times of the three rank orders (best and mean of two runs) and change with respect to the default order |
